@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15252f">
+  <meta name="description" content="Explorá los productos de Favela Almacén y prepará tu consulta por WhatsApp.">
+  <title>Favela Almacén | Tu almacén online</title>
+  <link rel="icon" href="assets/img/logo.png" type="image/png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/theme.js"></script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Ir al catálogo</a>
+
+  <div class="announcement"><span>Un almacén para todos los días</span><span aria-hidden="true">✦</span><span>Armá tu consulta online</span></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <img src="assets/img/logo.png" alt="" width="68" height="44">
+        <span class="brand-copy"><strong>Favela</strong><span>ALMACÉN</span></span>
+      </a>
+      <nav class="header-nav" aria-label="Navegación principal">
+        <a href="#catalogo">Productos</a>
+        <a href="#como-pedir">Cómo pedir</a>
+        <a data-whatsapp-contact href="#" target="_blank" rel="noopener noreferrer" hidden>Contacto</a>
+      </nav>
+      <details class="theme-picker" data-theme-picker>
+        <summary aria-label="Cambiar esquema de colores"><svg class="icon" aria-hidden="true"><use href="#i-palette"></use></svg><span class="theme-trigger-label">Colores</span><span class="theme-trigger-arrow" aria-hidden="true">⌄</span></summary>
+        <div class="theme-panel">
+          <p class="theme-panel-title">Elegí una paleta</p>
+          <p class="theme-panel-description">Probá los colores en esta tienda.</p>
+          <fieldset class="theme-options">
+            <legend class="visually-hidden">Esquema de colores</legend>
+            <label class="theme-choice"><input type="radio" name="color-scheme" value="favela" aria-label="Favela" checked><span class="theme-swatch theme-swatch--favela" aria-hidden="true"></span><span><strong>Favela</strong><small>Amarillo, azul y negro</small></span></label>
+            <label class="theme-choice"><input type="radio" name="color-scheme" value="noche" aria-label="Azul noche"><span class="theme-swatch theme-swatch--noche" aria-hidden="true"></span><span><strong>Azul noche</strong><small>Azul profundo y dorado</small></span></label>
+            <label class="theme-choice"><input type="radio" name="color-scheme" value="catalogo" aria-label="Catálogo claro"><span class="theme-swatch theme-swatch--catalogo" aria-hidden="true"></span><span><strong>Catálogo claro</strong><small>Blanco, azul y amarillo</small></span></label>
+            <label class="theme-choice"><input type="radio" name="color-scheme" value="bosque" aria-label="Bosque"><span class="theme-swatch theme-swatch--bosque" aria-hidden="true"></span><span><strong>Bosque</strong><small>Verde y natural</small></span></label>
+            <label class="theme-choice"><input type="radio" name="color-scheme" value="tierra" aria-label="Tierra"><span class="theme-swatch theme-swatch--tierra" aria-hidden="true"></span><span><strong>Tierra</strong><small>Cálido y natural</small></span></label>
+            <label class="theme-choice"><input type="radio" name="color-scheme" value="violeta" aria-label="Violeta"><span class="theme-swatch theme-swatch--violeta" aria-hidden="true"></span><span><strong>Violeta</strong><small>Suave y colorido</small></span></label>
+          </fieldset>
+          <p class="theme-panel-note">La elección se recuerda en este navegador.</p>
+          <p class="theme-panel-status" data-theme-status role="status" hidden></p>
+        </div>
+      </details>
+      <button class="cart-button" type="button" data-open-cart disabled aria-label="Abrir mi consulta">
+        <svg class="icon" aria-hidden="true"><use href="#i-cart"></use></svg>
+        <span class="cart-button-label">Mi consulta</span>
+        <span class="cart-count" data-cart-count hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> BIENVENIDOS A FAVELA ALMACÉN</p>
+          <h1>El almacén del barrio,<br><em>siempre a mano.</em></h1>
+          <p class="hero-lead">Encontrá esos productos de todos los días, prepará tu lista y consultanos por WhatsApp.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#catalogo">Explorar productos <span aria-hidden="true">→</span></a>
+            <a class="button button-hero-outline" href="#como-pedir">Cómo funciona</a>
+          </div>
+          <div class="hero-note"><span class="hero-note-icon" aria-hidden="true">✓</span> Elegí con calma. Confirmamos juntos tu consulta.</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art-halo"></div>
+          <img src="assets/img/logo.png" alt="" width="600" height="385">
+          <div class="hero-art-label"><span>♥</span><div><strong>Hecho para vos</strong><small>Tu lista, a tu manera</small></div></div>
+          <span class="hero-spark hero-spark-one">✳</span><span class="hero-spark hero-spark-two">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights" aria-label="Cómo usar el catálogo">
+      <div class="container highlights-inner">
+        <div><span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-grid"></use></svg></span><p><strong>Explorá el catálogo</strong><small><span data-product-total>—</span> productos para descubrir</small></p></div>
+        <div><span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-cart"></use></svg></span><p><strong>Armá tu lista</strong><small>Elegí las cantidades que necesitás</small></p></div>
+        <div><span class="highlight-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span><p><strong>Consultanos</strong><small>Confirmamos precio y disponibilidad</small></p></div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="catalog" aria-labelledby="catalog-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><h2 id="catalog-title">Nuestro almacén</h2><p>Encontrá lo que buscás y sumalo a tu consulta.</p></div>
+          <span class="section-decoration" aria-hidden="true">✳</span>
+        </div>
+
+
+
+        <div class="catalog-controls">
+          <label class="search" for="search">
+            <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+            <span class="visually-hidden">Buscar productos o marcas</span>
+            <input id="search" type="search" placeholder="Buscar productos, marcas..." autocomplete="off">
+          </label>
+          <aside class="category-sidebar" aria-label="Filtrar productos">
+            <details class="category-menu" data-category-menu open>
+              <summary><span><strong>Filtrar por categoría</strong><small data-current-category>Todos los productos</small></span><span class="category-menu-arrow" aria-hidden="true">⌄</span></summary>
+              <div class="category-options" data-categories role="group" aria-label="Filtrar por categoría"></div>
+            </details>
+          </aside>
+        </div>
+        <div class="catalog-layout">
+          <div class="catalog-results">
+            <div class="catalog-meta"><p data-result-count aria-live="polite"></p><span>Precios y disponibilidad sujetos a confirmación</span></div>
+            <div class="loading-state" data-loading role="status">Cargando productos...</div>
+            <div class="empty-state" data-error hidden>
+              <h3>No pudimos cargar el catálogo.</h3>
+              <p>Revisá que el servidor esté en funcionamiento e intentá nuevamente.</p>
+              <button class="button button-outline" type="button" data-retry>Reintentar</button>
+            </div>
+            <div data-grid></div>
+            <div class="empty-state" data-empty hidden>
+              <h3>No encontramos productos</h3>
+              <p>Probá con otra búsqueda o explorá todas las categorías.</p>
+              <button class="button button-outline" type="button" data-clear-search>Ver todos los productos</button>
+            </div>
+            <div class="more-wrap"><button class="button button-outline" type="button" data-show-more hidden>Mostrar más productos <span aria-hidden="true">↓</span></button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-pedir" class="how">
+      <div class="container how-inner">
+        <div class="how-intro"><p class="eyebrow">DEL ALMACÉN A TU WHATSAPP</p><h2>Vos elegís.<br><em>Nos escribís.</em></h2><p>Juntá lo que necesitás en el catálogo y mandanos tu consulta. Te contamos qué hay y cuánto cuesta.</p></div>
+        <ol class="how-steps">
+          <li><span>01</span><div><strong>Chusmeá el almacén</strong><p>Buscá lo que te hace falta o mirá los rubros.</p></div></li>
+          <li><span>02</span><div><strong>Armá tu listita</strong><p>Sumá productos y elegí las cantidades.</p></div></li>
+          <li><span>03</span><div><strong>Mandanos un WhatsApp</strong><p>Te confirmamos precios y disponibilidad.</p></div></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="brand brand-footer" href="#inicio">
+          <img src="assets/img/logo.png" alt="" width="68" height="44">
+          <span class="brand-copy"><strong>Favela</strong><span>ALMACÉN</span></span>
+        </a>
+        <p>Tu almacén, a un mensaje de distancia.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#catalogo">Productos</a><a href="#como-pedir">Cómo pedir</a>
+        <a data-whatsapp-contact href="#" target="_blank" rel="noopener noreferrer" hidden>WhatsApp</a>
+      </div>
+      <p class="footer-legal">Las fotos con créditos conservan sus autores y licencias en nuestra página de atribuciones. Algunas son ilustrativas. <a href="creditos.html">Ver todos los créditos</a>. El catálogo incluye información de Open Food Facts bajo <a href="https://opendatacommons.org/licenses/odbl/1.0/" target="_blank" rel="noopener noreferrer">ODbL</a>.</p>
+    </div>
+  </footer>
+
+  <button class="cart-fab" type="button" data-open-cart hidden disabled>
+    <span><svg class="icon" aria-hidden="true"><use href="#i-cart"></use></svg> Ver mi consulta</span>
+    <strong data-fab-count></strong>
+  </button>
+
+  <dialog class="cart-drawer" data-cart-dialog aria-labelledby="cart-title">
+    <div class="drawer-inner">
+      <header class="drawer-header"><div><p class="eyebrow eyebrow-dark">TU LISTA</p><h2 id="cart-title">Mi consulta</h2></div><button class="icon-button" type="button" data-close-cart aria-label="Cerrar consulta">×</button></header>
+      <div class="drawer-body">
+        <div class="cart-empty" data-cart-empty><span aria-hidden="true">♡</span><h3>Tu lista está vacía</h3><p>Agregá productos para preparar tu consulta.</p><button class="button button-outline" type="button" data-close-cart>Explorar productos</button></div>
+        <ul class="cart-list" data-cart-list></ul>
+      </div>
+      <footer class="drawer-footer">
+        <div class="cart-estimate" data-cart-estimate hidden><span data-estimate-label></span><strong data-estimate-value></strong></div>
+        <p class="cart-disclaimer">Esto es una consulta, no una compra ni una reserva. Los precios y la disponibilidad se confirman con el almacén.</p>
+        <p class="cart-warning" data-contact-warning hidden>WhatsApp no está configurado. Podés copiar tu consulta.</p>
+        <a class="button button-whatsapp button-block" data-send-order target="_blank" rel="noopener noreferrer" aria-disabled="true"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg> Consultar por WhatsApp</a>
+        <button class="button button-outline button-block" type="button" data-copy-order disabled>Copiar consulta</button>
+        <label class="manual-copy" data-manual-copy hidden>Seleccioná y copiá el texto<textarea data-copy-text readonly rows="6"></textarea></label>
+        <button class="link-button" type="button" data-clear-cart hidden>Vaciar lista</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <div class="toast" data-toast role="status" aria-live="polite" hidden></div>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="18" cy="20" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.5 15.5 4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="4" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4" y="14" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="14" y="14" width="6" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11.6a8 8 0 0 1-11.9 7L4 20l1.3-3.8A8 8 0 1 1 20 11.6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9 10.7h6M9 14h4" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5m0-8h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18h1.1a2.1 2.1 0 0 0 1.5-3.6 1.5 1.5 0 0 1 1-2.5H18a3 3 0 0 0 3-3c0-5-4-8.9-9-8.9Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7.5" cy="11.5" r="1" fill="currentColor"/><circle cx="10" cy="7.5" r="1" fill="currentColor"/><circle cx="15" cy="7.5" r="1" fill="currentColor"/><circle cx="17.5" cy="11" r="1" fill="currentColor"/></symbol>
+  </svg>
+</body>
+</html>

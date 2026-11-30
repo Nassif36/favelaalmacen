@@ -1,0 +1,34 @@
+import { formatMoney, formatQuantity } from './format.js';
+
+export function buildOrderMessage(items, productsById, businessName = 'Favela Almacén') {
+  if (!items.length) throw new Error('Agregá productos antes de preparar la consulta.');
+  let pricedSubtotal = 0;
+  let missingPrices = false;
+  const lines = items.map((item) => {
+    const product = productsById.get(item.id);
+    if (!product) throw new Error('El pedido contiene un producto que no está en el catálogo.');
+    const price = product.price === null
+      ? ''
+      : `${formatMoney(product.price)} por unidad (referencia)`;
+    if (product.price === null) missingPrices = true;
+    else pricedSubtotal += product.price * item.quantity;
+    return `- ${product.name}: ${formatQuantity(item.quantity)} · ${price}`;
+  });
+  const subtotal = pricedSubtotal > 0
+    ? `${missingPrices ? 'Subtotal parcial estimado de productos con precio' : 'Subtotal estimado'}: ${formatMoney(pricedSubtotal)}`
+    : '';
+  return [
+    '¡Hola! Quiero consultar por estos productos:',
+    '',
+    ...lines,
+    ...(subtotal ? ['', subtotal] : []),
+    '',
+    `Consulta preparada desde ${businessName}.`
+  ].join('\n');
+}
+
+export function buildWhatsAppUrl(number, message) {
+  const digits = String(number ?? '').replace(/\D/g, '');
+  if (!/^\d{10,15}$/.test(digits)) throw new Error('El WhatsApp de la tienda no está configurado correctamente.');
+  return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+}

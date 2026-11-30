@@ -1,0 +1,84 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtemp, mkdir, readFile, rmdir, unlink, writeFile } from 'node:fs/promises';
+import { get as httpGet } from 'node:http';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { createLocalServer } from '../tools/servidor-local.mjs';
+
+test('el servidor local valida, protege y versiona los guardados del catálogo', async (t) => {
+  const root = await mkdtemp(join(tmpdir(), 'favela-almacen-test-'));
+  const data = join(root, 'data');
+  const path = join(data, 'catalog.json');
+  await mkdir(data);
+  const initial = {
+    schemaVersion: 1, source: 'Inventario', sourceExportedAt: '2026-11-11T13:00:00Z',
+    updatedAt: null, categories: ['Almacén'],
+    products: [
+      { id: 'uno', name: 'Yerba', brand: '', category: 'Almacén', image: null, price: 500, stock: 0, credit: null },
+      { id: 'dos', name: 'Arroz', brand: 'Marca', category: 'Almacén', image: null, price: 845, stock: 7, credit: null },
+      { id: 'tres', name: 'Harina', brand: '', category: 'Almacén', image: null, price: null, credit: null }
+    ]
+  };
+  await writeFile(path, JSON.stringify(initial), 'utf8');
+  const server = createLocalServer({ root });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  t.after(async () => {
+    await new Promise((resolve, reject) => server.close((error) => error ? reject(error) : resolve()));
+    await unlink(path);
+    await rmdir(data);
+    await rmdir(root);
+  });
+
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const url = `${base}/api/catalog`;
+  const get = await fetch(url);
+  assert.equal(get.status, 200);
+  const revision = get.headers.get('etag');
+  assert.ok(revision);
+  assert.equal((await get.json()).products[0].stock, 0);
+  assert.equal((await fetch(`${base}/tools/servidor-local.mjs`)).status, 404);
+  const foreignHostStatus = await new Promise((resolve, reject) => {
+    const request = httpGet(url, { headers: { Host: 'otro-sitio.example' } }, (response) => {
+      response.resume();
+      resolve(response.statusCode);
+    });
+    request.on('error', reject);
+  });
+  assert.equal(foreignHostStatus, 403);
+
+  const changed = structuredClone(initial);
+  changed.products[0].price = 1250.5;
+  const headers = { 'Content-Type': 'application/json', 'If-Match': revision };
+  const invalidOrigin = await fetch(url, { method: 'PUT', headers: { ...headers, Origin: 'https://otro-sitio.example' }, body: JSON.stringify(changed) });
+  assert.equal(invalidOrigin.status, 403);
+  const withoutOrigin = await fetch(url, { method: 'PUT', headers, body: JSON.stringify(changed) });
+  assert.equal(withoutOrigin.status, 403);
+  const tooLarge = await fetch(url, { method: 'PUT', headers: { ...headers, Origin: base }, body: 'x'.repeat(4 * 1024 * 1024 + 1) });
+  assert.equal(tooLarge.status, 413);
+
+  const save = () => fetch(url, {
+    method: 'PUT',
+    headers: { ...headers, Origin: base },
+    body: JSON.stringify({ baseUpdatedAt: null, force: false, catalog: changed })
+  });
+  const results = await Promise.all([save(), save()]);
+  assert.deepEqual(results.map((result) => result.status).sort(), [200, 409]);
+  const currentResponse = await fetch(url);
+  const currentRevision = currentResponse.headers.get('etag');
+  const current = await currentResponse.json();
+  assert.equal(current.products[0].stock, 0);
+  assert.equal(current.products[0].price, 1250.5);
+  assert.deepEqual(current.products[1], initial.products[1]);
+  assert.deepEqual(current.products[2], initial.products[2]);
+  assert.ok(current.updatedAt);
+
+  current.products[0].price = -1;
+  const invalid = await fetch(url, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json', 'If-Match': currentRevision, Origin: base },
+    body: JSON.stringify(current)
+  });
+  assert.equal(invalid.status, 400);
+  assert.equal(JSON.parse(await readFile(path, 'utf8')).products[0].price, 1250.5);
+});
