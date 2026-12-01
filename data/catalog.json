@@ -28,7 +28,7 @@
       "category": "Almacén",
       "price": null,
       "active": true,
-      "image": "assets/products/hielo.jpg",
+      "image": "assets/products/hielo.webp",
       "credit": null,
       "imageRightsApproved": true
     },
@@ -48,7 +48,7 @@
       "name": "TAKIS 85 G",
       "brand": "Takis",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/takis.jpg",
+      "image": "assets/products/takis.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -59,7 +59,7 @@
       "name": "COPOZ DE MAIZ AZUCARADOS",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/3e1b4995cbed0eeedd0c169b.jpg",
+      "image": "assets/products/3e1b4995cbed0eeedd0c169b.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -68,7 +68,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/2020-05-03_09_27_12_A_sample_of_Kellogg%27s_Frosted_Flakes_cereal_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -77,7 +77,7 @@
       "name": "AGUA CALIENTE",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/9bde700a861568cb6906b3fb.jpg",
+      "image": "assets/products/9bde700a861568cb6906b3fb.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -87,7 +87,7 @@
       "name": "ACONDICIONADOR DOVE NUTRICION",
       "brand": "Dove",
       "category": "Almacén",
-      "image": "assets/products/f4ea983a5466a0b1d1c2bdc4.jpg",
+      "image": "assets/products/f4ea983a5466a0b1d1c2bdc4.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -97,7 +97,7 @@
       "name": "REX 125G",
       "brand": "Rex",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/dbc90f5bf553e8f793e8412d.jpg",
+      "image": "assets/products/dbc90f5bf553e8f793e8412d.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -107,7 +107,7 @@
       "name": "NUTELLA",
       "brand": "Nutella",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/56d48570eeac647c4eef1bf4.jpg",
+      "image": "assets/products/56d48570eeac647c4eef1bf4.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -117,7 +117,7 @@
       "name": "PITUZAS VAINILLA",
       "brand": "Pitusas",
       "category": "Almacén",
-      "image": "assets/products/pitu160vain.jpg",
+      "image": "assets/products/pitu160vain.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -128,7 +128,7 @@
       "name": "SARDINAS CUMANA 125 G",
       "brand": "Cumaná",
       "category": "Varios",
-      "image": "assets/products/4c4b22e4d69196ece3b4b1b0.jpg",
+      "image": "assets/products/4c4b22e4d69196ece3b4b1b0.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -170,7 +170,7 @@
       "name": "LINA PROTECTORES DIARIOS X20",
       "brand": "Lina",
       "category": "Almacén",
-      "image": "assets/products/40a11f065650d28ba561e776.jpg",
+      "image": "assets/products/40a11f065650d28ba561e776.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -180,7 +180,7 @@
       "name": "POETT SUAVIDAD DE BEBE",
       "brand": "Poett",
       "category": "Almacén",
-      "image": "assets/products/b8b32ad4bbb0dcc5a3aaec36.jpg",
+      "image": "assets/products/b8b32ad4bbb0dcc5a3aaec36.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -190,7 +190,7 @@
       "name": "PLUSBELLE ACONDICIONADOR PROTECCION OLEO DE COCO Y KARITE",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/7fe243df80cec9191aa5ed40.jpg",
+      "image": "assets/products/7fe243df80cec9191aa5ed40.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -200,7 +200,7 @@
       "name": "MARROC FEL FORT",
       "brand": "Fel Fort",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/7eeadeab71e9da25d3c5aee0.jpg",
+      "image": "assets/products/7eeadeab71e9da25d3c5aee0.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -209,7 +209,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/020/600/6106/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -218,7 +218,7 @@
       "name": "QUESO CREMOSO X1 KG",
       "brand": "",
       "category": "Fiambrería",
-      "image": "assets/products/e2695402d92f50e05634d82d.jpg",
+      "image": "assets/products/e2695402d92f50e05634d82d.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -228,7 +228,7 @@
       "name": "YOGOUR FRUTILLA",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/c6b73959e806041d13126e29.jpg",
+      "image": "assets/products/c6b73959e806041d13126e29.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -238,7 +238,7 @@
       "name": "AZUCAR LEDEZMA",
       "brand": "Ledesma",
       "category": "Almacén",
-      "image": "assets/products/azucarledesma.jpg",
+      "image": "assets/products/azucarledesma.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -249,7 +249,7 @@
       "name": "PRIMAVERA INCA",
       "brand": "Inca",
       "category": "Varios",
-      "image": "assets/products/primainca.jpg",
+      "image": "assets/products/primainca.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -260,7 +260,7 @@
       "name": "PALITO HELADO CHOCOLATE CREMA",
       "brand": "",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/936c171112d7728e376d04e4.jpg",
+      "image": "assets/products/936c171112d7728e376d04e4.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -270,7 +270,7 @@
       "name": "GALLETITAS X3",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/17643f0037e5e15c154c11ba.jpg",
+      "image": "assets/products/17643f0037e5e15c154c11ba.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -280,7 +280,7 @@
       "name": "ALGODON ESTRELLA",
       "brand": "Estrella",
       "category": "Varios",
-      "image": "assets/products/4db169285768d65c995a11b9.jpg",
+      "image": "assets/products/4db169285768d65c995a11b9.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -289,7 +289,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/006/400/0124/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -298,7 +298,7 @@
       "name": "LUCCHETTI MOSTACHOL",
       "brand": "Lucchetti",
       "category": "Fideos",
-      "image": "assets/products/luchmostchol.jpg",
+      "image": "assets/products/luchmostchol.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -309,7 +309,7 @@
       "name": "DULCE DE LECHE EL QUEBRACHAL 400G",
       "brand": "El Quebrachal",
       "category": "Almacén",
-      "image": "assets/products/quebrachal400.jpg",
+      "image": "assets/products/quebrachal400.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -320,7 +320,7 @@
       "name": "PATE DE FOIDE",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/1995e2c4653a49dcf3c95ce7.jpg",
+      "image": "assets/products/1995e2c4653a49dcf3c95ce7.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -329,7 +329,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/A_Chicken_Liver_pate_from_The_Grand_Cafe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -338,7 +338,7 @@
       "name": "PAPAS FRITAS KRACHITOS TRDICIONAL Y CHEDDAR 105G",
       "brand": "Krachitos",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/84ec13363673741a47df67ea.jpg",
+      "image": "assets/products/84ec13363673741a47df67ea.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -348,7 +348,7 @@
       "name": "AGUA CON GAS VILLAVICENCIO 500ML",
       "brand": "Villavicencio",
       "category": "Bebidas",
-      "image": "assets/products/1dcbf9bc7cf3b826293598cf.jpg",
+      "image": "assets/products/1dcbf9bc7cf3b826293598cf.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -358,7 +358,7 @@
       "name": "AGUA SMART WATER 591ML",
       "brand": "Smartwater",
       "category": "Bebidas",
-      "image": "assets/products/ec1cb1304719ea817b01663e.jpg",
+      "image": "assets/products/ec1cb1304719ea817b01663e.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -368,7 +368,7 @@
       "name": "QUESO X 100 GRAMOS",
       "brand": "",
       "category": "Fiambrería",
-      "image": "assets/products/06f3a7ffb1babe1d9627cf4b.jpg",
+      "image": "assets/products/06f3a7ffb1babe1d9627cf4b.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -378,7 +378,7 @@
       "name": "GELATINA CEREZA RAVANA",
       "brand": "Ravana",
       "category": "Varios",
-      "image": "assets/products/gelaravan.jpg",
+      "image": "assets/products/gelaravan.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -389,7 +389,7 @@
       "name": "CIGARRILLOS MASTER X20U",
       "brand": "Master",
       "category": "Almacén",
-      "image": "assets/products/d89756539482b84008c1d7ef.jpg",
+      "image": "assets/products/d89756539482b84008c1d7ef.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -399,7 +399,7 @@
       "name": "MATE COCIDO PLAYADITO",
       "brand": "Playadito",
       "category": "Varios",
-      "image": "assets/products/99e08edc79343febaa0d9e3e.jpg",
+      "image": "assets/products/99e08edc79343febaa0d9e3e.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -409,7 +409,7 @@
       "name": "ESPIRALES RAID X 4",
       "brand": "Raid",
       "category": "Almacén",
-      "image": "assets/products/98ef26e51e2cee2e952b1cf2.jpg",
+      "image": "assets/products/98ef26e51e2cee2e952b1cf2.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -419,7 +419,7 @@
       "name": "COPOS DE MAIZ",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/e80518e5c4f845f729c2b5d8.jpg",
+      "image": "assets/products/e80518e5c4f845f729c2b5d8.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -428,7 +428,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/2020-05-04_10_40_21_A_sample_of_Kellogg%27s_Corn_Flakes_cereal_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -437,7 +437,7 @@
       "name": "CEPILLO DE DIENTE COLGATE",
       "brand": "Colgate",
       "category": "Varios",
-      "image": "assets/products/cepillocol.jpg",
+      "image": "assets/products/cepillocol.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -448,7 +448,7 @@
       "name": "MAGDALENA MAROLEO",
       "brand": "Marolio",
       "category": "Almacén",
-      "image": "assets/products/7c793a9a75e95f7b0944b318.jpg",
+      "image": "assets/products/7c793a9a75e95f7b0944b318.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -458,7 +458,7 @@
       "name": "FINLANDIA MAS LIVIANO",
       "brand": "Finlandia",
       "category": "Varios",
-      "image": "assets/products/finliviano.jpg",
+      "image": "assets/products/finliviano.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -469,7 +469,7 @@
       "name": "YERBA TARAGUI",
       "brand": "Taragüi",
       "category": "Almacén",
-      "image": "assets/products/yerbataragui.jpeg",
+      "image": "assets/products/yerbataragui.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -491,7 +491,7 @@
       "name": "MENTHOPLUS SABOR MIEL",
       "brand": "Menthoplus",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/8d5c239540cdbd06e08d387c.jpg",
+      "image": "assets/products/8d5c239540cdbd06e08d387c.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -500,7 +500,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/000/007/795/8655/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "Imagen rotada 90 grados a la derecha y guardada nuevamente en JPEG. Además, se rotó 180 grados y se guardó nuevamente en JPEG.",
+        "changes": "Imagen rotada 90 grados a la derecha y guardada nuevamente en JPEG. Además, se rotó 180 grados y se guardó nuevamente en JPEG. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -509,7 +509,7 @@
       "name": "SOBRE LEVADURA X 2",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/45e901629524ef297629c514.jpg",
+      "image": "assets/products/45e901629524ef297629c514.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -519,7 +519,7 @@
       "name": "JABON LIQUIDO ALA",
       "brand": "Ala",
       "category": "Almacén",
-      "image": "assets/products/e3b1aea134f3ff9c8355e1d1.jpg",
+      "image": "assets/products/e3b1aea134f3ff9c8355e1d1.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -529,7 +529,7 @@
       "name": "POXIRAN",
       "brand": "Poxiran",
       "category": "Almacén",
-      "image": "assets/products/3e0d5eb4dbd5cdd7ade24e42.jpg",
+      "image": "assets/products/3e0d5eb4dbd5cdd7ade24e42.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -539,7 +539,7 @@
       "name": "PAPEL HIGIENICO",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/d67af65eba8c6e5227a0fbea.jpg",
+      "image": "assets/products/d67af65eba8c6e5227a0fbea.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -548,7 +548,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Toilet_paper_roll.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -557,7 +557,7 @@
       "name": "BIZCOCHITOS DON SATUR",
       "brand": "Don Satur",
       "category": "Almacén",
-      "image": "assets/products/7a9d56a83b71befdbc7ca2e2.jpg",
+      "image": "assets/products/7a9d56a83b71befdbc7ca2e2.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -566,7 +566,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/573/500/0328/22.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -575,7 +575,7 @@
       "name": "SALADIX 100G",
       "brand": "Saladix",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/saladix.jpg",
+      "image": "assets/products/saladix.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -586,7 +586,7 @@
       "name": "TALLARIN MAROLEO",
       "brand": "Marolio",
       "category": "Fideos",
-      "image": "assets/products/fdcc058fa6de9ac71e04a0a3.jpg",
+      "image": "assets/products/fdcc058fa6de9ac71e04a0a3.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -596,7 +596,7 @@
       "name": "HARINA CASERITA",
       "brand": "Caserita",
       "category": "Almacén",
-      "image": "assets/products/caserita000.jpg",
+      "image": "assets/products/caserita000.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -607,7 +607,7 @@
       "name": "SHAMPOO DOVE NUTRICION 200 ML",
       "brand": "Dove",
       "category": "Almacén",
-      "image": "assets/products/0404c54ddb014debeafd6f8c.jpg",
+      "image": "assets/products/0404c54ddb014debeafd6f8c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -617,7 +617,7 @@
       "name": "KRACHITOS MANI PELADO",
       "brand": "Krachitos",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/1f405515baff5f917b658050.jpg",
+      "image": "assets/products/1f405515baff5f917b658050.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -626,7 +626,7 @@
         "imageUrl": "https://images.openfoodfacts.net/images/products/779/452/041/2216/front_es.4.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -657,7 +657,7 @@
       "name": "LINA TOALLITAS X16",
       "brand": "Lina",
       "category": "Almacén",
-      "image": "assets/products/99f5b65090bfaa6b2bf90810.jpg",
+      "image": "assets/products/99f5b65090bfaa6b2bf90810.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -667,7 +667,7 @@
       "name": "SIDIET CLASICO X 200ML",
       "brand": "Sidiet",
       "category": "Almacén",
-      "image": "assets/products/28d5a7f375d777aba8880e1e.jpg",
+      "image": "assets/products/28d5a7f375d777aba8880e1e.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -677,7 +677,7 @@
       "name": "GRASA ESANI",
       "brand": "Esani",
       "category": "Varios",
-      "image": "assets/products/7b10bbc98380861b4d30dd17.jpg",
+      "image": "assets/products/7b10bbc98380861b4d30dd17.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -698,7 +698,7 @@
       "name": "VIRULANA ROLLITOS X10",
       "brand": "Virulana",
       "category": "Almacén",
-      "image": "assets/products/f6a67e3a2fecc26079e8cff1.jpg",
+      "image": "assets/products/f6a67e3a2fecc26079e8cff1.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -708,7 +708,7 @@
       "name": "ANILLITO AZUCARADAS",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/6d7a131a4e8258bfebc30d56.jpg",
+      "image": "assets/products/6d7a131a4e8258bfebc30d56.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -729,7 +729,7 @@
       "name": "OREGANO 537",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/8cf34095b799a6ba02051ae0.jpg",
+      "image": "assets/products/8cf34095b799a6ba02051ae0.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -750,7 +750,7 @@
       "name": "TABACO 4 LEGUAS",
       "brand": "4 Leguas",
       "category": "Almacén",
-      "image": "assets/products/4fbf1feb869e2eafb4b4743f.jpg",
+      "image": "assets/products/4fbf1feb869e2eafb4b4743f.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -793,7 +793,7 @@
       "name": "TASK GUANTES MULTIUSO",
       "brand": "Task",
       "category": "Almacén",
-      "image": "assets/products/5538c3dee15b2d3e939b7924.jpg",
+      "image": "assets/products/5538c3dee15b2d3e939b7924.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -813,7 +813,7 @@
       "name": "ENCENDEDOR CANDELA",
       "brand": "Candela",
       "category": "Almacén",
-      "image": "assets/products/4ae81d4c300c3f19e97457de.jpg",
+      "image": "assets/products/4ae81d4c300c3f19e97457de.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -823,7 +823,7 @@
       "name": "PLUSBELLE SHAMPOO OLEO DE COCO Y KARITE",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/060f5787bf2bbdd922b3fda9.jpg",
+      "image": "assets/products/060f5787bf2bbdd922b3fda9.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -833,7 +833,7 @@
       "name": "YERBA ROSAMONTE SUAVE 500G",
       "brand": "Rosamonte",
       "category": "Almacén",
-      "image": "assets/products/yerbarosa.jpg",
+      "image": "assets/products/yerbarosa.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -855,7 +855,7 @@
       "name": "PAÑALES PROTECT PLUS X8 M",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/90b2fdd23ab8a938acdebbd1.jpg",
+      "image": "assets/products/90b2fdd23ab8a938acdebbd1.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -865,7 +865,7 @@
       "name": "CLIGHT MANZANA",
       "brand": "Clight",
       "category": "Varios",
-      "image": "assets/products/d0ee35776e06325d63202c37.jpg",
+      "image": "assets/products/d0ee35776e06325d63202c37.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -875,7 +875,7 @@
       "name": "MEDIA TARDE X3 U",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/55bb7daf3853fad274bddbec.jpg",
+      "image": "assets/products/55bb7daf3853fad274bddbec.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -896,7 +896,7 @@
       "name": "PEPAS TRIO",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/pepatrio.jpg",
+      "image": "assets/products/pepatrio.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -907,7 +907,7 @@
       "name": "GUAYMAYEN TRIPLE BLANCO 70G",
       "brand": "Guaymallén",
       "category": "Almacén",
-      "image": "assets/products/guaytriblanco.jpg",
+      "image": "assets/products/guaytriblanco.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -918,7 +918,7 @@
       "name": "MINI TAPITAS FACHITAS 400G",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/1f67779a97fee0c06bbbabc9.jpg",
+      "image": "assets/products/1f67779a97fee0c06bbbabc9.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -928,7 +928,7 @@
       "name": "CORONA 330ML",
       "brand": "Corona",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/Corona-330.png",
+      "image": "assets/products/Corona-330.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -939,7 +939,7 @@
       "name": "LAPICERA BIC",
       "brand": "BIC",
       "category": "Varios",
-      "image": "assets/products/ab7d4635b796c056216a9a6b.jpg",
+      "image": "assets/products/ab7d4635b796c056216a9a6b.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -949,7 +949,7 @@
       "name": "MARLBORO CREFTERD MENTOLADO X 20",
       "brand": "Marlboro",
       "category": "Almacén",
-      "image": "assets/products/8720039db16847013c9de18e.jpg",
+      "image": "assets/products/8720039db16847013c9de18e.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -959,7 +959,7 @@
       "name": "DULCE DE BATATA X 500",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/6fef8dbe518d99794c5948ff.jpg",
+      "image": "assets/products/6fef8dbe518d99794c5948ff.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -991,7 +991,7 @@
       "name": "PAPAS FRITAS CRCHITOS DE CREMA Y CEBOLLA 55G",
       "brand": "",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/c2d3d5e8100addff2bf194e8.jpg",
+      "image": "assets/products/c2d3d5e8100addff2bf194e8.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1012,7 +1012,7 @@
       "name": "JORGITO 50 BLANCO",
       "brand": "Jorgito",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/jorgitoblanco.jpg",
+      "image": "assets/products/jorgitoblanco.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1023,7 +1023,7 @@
       "name": "QUITASMALTE ALGABO",
       "brand": "Algabo",
       "category": "Varios",
-      "image": "assets/products/5cd3438e67388ca56b45de83.jpg",
+      "image": "assets/products/5cd3438e67388ca56b45de83.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1054,7 +1054,7 @@
       "name": "PAPELILLO OCB NEGRO",
       "brand": "OCB",
       "category": "Almacén",
-      "image": "assets/products/ec8d64a2952c567217646ccd.jpg",
+      "image": "assets/products/ec8d64a2952c567217646ccd.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1063,7 +1063,7 @@
         "imageUrl": "https://images.openproductsfacts.org/images/products/000/003/005/2765/front_fr.11.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -1072,7 +1072,7 @@
       "name": "TE LA VIRGINIA LIMON",
       "brand": "La Virginia",
       "category": "Varios",
-      "image": "assets/products/cfa8371d7f4c40228fd30ee2.jpg",
+      "image": "assets/products/cfa8371d7f4c40228fd30ee2.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1082,7 +1082,7 @@
       "name": "JABON LIQUIDO SKIP",
       "brand": "Skip",
       "category": "Almacén",
-      "image": "assets/products/liquidoskip.png",
+      "image": "assets/products/liquidoskip.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1104,7 +1104,7 @@
       "name": "SMIRNOFF",
       "brand": "Smirnoff",
       "category": "Varios",
-      "image": "assets/products/74428984bd269dba47893669.jpg",
+      "image": "assets/products/74428984bd269dba47893669.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1113,7 +1113,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Smirnoff_Vodka_bottle_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -1132,7 +1132,7 @@
       "name": "DETERGENTE ALA LIMON",
       "brand": "Ala",
       "category": "Almacén",
-      "image": "assets/products/498a8106a37b9709d4d9df35.jpg",
+      "image": "assets/products/498a8106a37b9709d4d9df35.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1153,7 +1153,7 @@
       "name": "GALLETITAS GALLEGUITAS",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/galeg.jpg",
+      "image": "assets/products/galeg.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1164,7 +1164,7 @@
       "name": "HARINA PUREZA 0000",
       "brand": "Pureza",
       "category": "Varios",
-      "image": "assets/products/purez000.png",
+      "image": "assets/products/purez000.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1186,7 +1186,7 @@
       "name": "MANAOS COLA ZERO 2.25L",
       "brand": "Manaos",
       "category": "Bebidas",
-      "image": "assets/products/eacc2f0f1db8852c27737f6b.jpg",
+      "image": "assets/products/eacc2f0f1db8852c27737f6b.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1196,7 +1196,7 @@
       "name": "LENTEJAS INCA",
       "brand": "Inca",
       "category": "Varios",
-      "image": "assets/products/lenteinca.jpg",
+      "image": "assets/products/lenteinca.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1207,7 +1207,7 @@
       "name": "MAYONESA NATURA",
       "brand": "Natura",
       "category": "Varios",
-      "image": "assets/products/mayonatu.jpg",
+      "image": "assets/products/mayonatu.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1218,7 +1218,7 @@
       "name": "GELATINA NARANJA",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/a00224d64683ffa4cbfb47ea.jpg",
+      "image": "assets/products/a00224d64683ffa4cbfb47ea.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1227,7 +1227,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/762/221/064/7283/2.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "Foto ilustrativa.",
+        "changes": "Foto ilustrativa. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -1236,7 +1236,7 @@
       "name": "CURITAS",
       "brand": "Curitas",
       "category": "Almacén",
-      "image": "assets/products/9f552f93b18991209b9c2c7b.jpg",
+      "image": "assets/products/9f552f93b18991209b9c2c7b.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1246,7 +1246,7 @@
       "name": "BAGGIO MANZANA 1L",
       "brand": "Baggio",
       "category": "Bebidas",
-      "image": "assets/products/bagio-manzana-1.jpg",
+      "image": "assets/products/bagio-manzana-1.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1309,7 +1309,7 @@
       "name": "CAFÉ EN SAQUITOS LA MORENITA X 1",
       "brand": "La Morenita",
       "category": "Varios",
-      "image": "assets/products/morenit.jpg",
+      "image": "assets/products/morenit.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1331,7 +1331,7 @@
       "name": "CIF DETERGENTE LIMON",
       "brand": "Cif",
       "category": "Almacén",
-      "image": "assets/products/8b1a1cac48e76887ab7cfacf.jpg",
+      "image": "assets/products/8b1a1cac48e76887ab7cfacf.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1341,7 +1341,7 @@
       "name": "DEDALOTOS LUCHETTI",
       "brand": "Lucchetti",
       "category": "Fideos",
-      "image": "assets/products/b0a92d7e5403551d21372337.jpg",
+      "image": "assets/products/b0a92d7e5403551d21372337.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1351,7 +1351,7 @@
       "name": "ALCOHOL X 250",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/ae90742b5f81541f3caad905.jpg",
+      "image": "assets/products/ae90742b5f81541f3caad905.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1360,7 +1360,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/841/458/003/3174/2.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "Foto ilustrativa.",
+        "changes": "Foto ilustrativa. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -1380,7 +1380,7 @@
       "name": "OFF AEROSOL",
       "brand": "Off",
       "category": "Almacén",
-      "image": "assets/products/3eb63e64702ccf3631abcd81.jpg",
+      "image": "assets/products/3eb63e64702ccf3631abcd81.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1389,7 +1389,7 @@
         "imageUrl": "https://images.openproductsfacts.org/images/products/789/465/013/0117/front_pt.7.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -1398,7 +1398,7 @@
       "name": "QUESO RAYADO LA QUESERA 40G",
       "brand": "La Quesera",
       "category": "Almacén",
-      "image": "assets/products/6c125c889b981fbbe5ab1a31.jpg",
+      "image": "assets/products/6c125c889b981fbbe5ab1a31.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1407,7 +1407,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/288/200/0010/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -1416,7 +1416,7 @@
       "name": "CERVEZA PATAGONIA VERA IPA",
       "brand": "Patagonia",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/32fb3ca18cae6e2be72bd49b.jpg",
+      "image": "assets/products/32fb3ca18cae6e2be72bd49b.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1425,7 +1425,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/279/800/3938/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -1434,7 +1434,7 @@
       "name": "LEGUI 750ML",
       "brand": "Legui",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/2b6f4d07492e4103aceccbcb.jpg",
+      "image": "assets/products/2b6f4d07492e4103aceccbcb.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1444,7 +1444,7 @@
       "name": "DULCE DE MEMBRILLO",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/70e1abfc24cfb33f3b1cad05.jpg",
+      "image": "assets/products/70e1abfc24cfb33f3b1cad05.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1453,7 +1453,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Dulce_de_Membrillo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -1462,7 +1462,7 @@
       "name": "COCA COLA 2.25L",
       "brand": "Coca-Cola",
       "category": "Bebidas",
-      "image": "assets/products/01a02b954787b264d378bb7e.jpg",
+      "image": "assets/products/01a02b954787b264d378bb7e.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1472,7 +1472,7 @@
       "name": "BOMBON HAMLET X1U",
       "brand": "Hamlet",
       "category": "Almacén",
-      "image": "assets/products/e74c33bc0d92679666088148.jpg",
+      "image": "assets/products/e74c33bc0d92679666088148.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1482,7 +1482,7 @@
       "name": "DEDALES MAROLEO",
       "brand": "Marolio",
       "category": "Fideos",
-      "image": "assets/products/4ed2d9e5b16c71b8ade10690.jpg",
+      "image": "assets/products/4ed2d9e5b16c71b8ade10690.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1492,7 +1492,7 @@
       "name": "MENTHOPLUS ROJO",
       "brand": "Menthoplus",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/a46330ecf3db5f35d2e025f3.jpg",
+      "image": "assets/products/a46330ecf3db5f35d2e025f3.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1502,7 +1502,7 @@
       "name": "JABON FEDERAL",
       "brand": "Federal",
       "category": "Almacén",
-      "image": "assets/products/1940ee69a5dbdcbb364ef47c.jpg",
+      "image": "assets/products/1940ee69a5dbdcbb364ef47c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1512,7 +1512,7 @@
       "name": "PAN RALLADO EXCLUSIVO",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/a3209404e2443b8a875aa6d0.jpg",
+      "image": "assets/products/a3209404e2443b8a875aa6d0.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1522,7 +1522,7 @@
       "name": "VINAGRE GUSTOSO 1 L",
       "brand": "Gustoso",
       "category": "Almacén",
-      "image": "assets/products/c2d2ba705b174eea901d5b02.jpg",
+      "image": "assets/products/c2d2ba705b174eea901d5b02.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1532,7 +1532,7 @@
       "name": "AGUA SMART WATER CON GAS",
       "brand": "Smartwater",
       "category": "Bebidas",
-      "image": "assets/products/884afdb9c2ef5eff6f71db50.jpg",
+      "image": "assets/products/884afdb9c2ef5eff6f71db50.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1542,7 +1542,7 @@
       "name": "BLEM LUSTRAMUEBLES",
       "brand": "Blem",
       "category": "Almacén",
-      "image": "assets/products/d2b8c0cc12fe82a26c23e143.jpg",
+      "image": "assets/products/d2b8c0cc12fe82a26c23e143.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1552,7 +1552,7 @@
       "name": "CHOCOLATE HAMLET CHOCOLATOSO 43G",
       "brand": "Hamlet",
       "category": "Almacén",
-      "image": "assets/products/337fedd782fe85ab411d90ed.jpg",
+      "image": "assets/products/337fedd782fe85ab411d90ed.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1562,7 +1562,7 @@
       "name": "AQUARIUS PERA 600ML",
       "brand": "Aquarius",
       "category": "Bebidas",
-      "image": "assets/products/cd0604dd4a0653c920aaa49f.jpg",
+      "image": "assets/products/cd0604dd4a0653c920aaa49f.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1572,7 +1572,7 @@
       "name": "100G QUESO",
       "brand": "",
       "category": "Fiambrería",
-      "image": "assets/products/225c0739735df6a385e1d050.jpg",
+      "image": "assets/products/225c0739735df6a385e1d050.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1582,7 +1582,7 @@
       "name": "CERAMICOL LUSTRAMUEBLES",
       "brand": "Ceramicol",
       "category": "Almacén",
-      "image": "assets/products/ceramicol.jpg",
+      "image": "assets/products/ceramicol.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1593,7 +1593,7 @@
       "name": "SONRISAS GALLETITAS",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/c081bfc3f9600f53645e5ee7.jpg",
+      "image": "assets/products/c081bfc3f9600f53645e5ee7.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1603,7 +1603,7 @@
       "name": "VIRULANA ESPONJA",
       "brand": "Virulana",
       "category": "Almacén",
-      "image": "assets/products/943691c970acf18d5ca37113.jpg",
+      "image": "assets/products/943691c970acf18d5ca37113.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1634,7 +1634,7 @@
       "name": "ACONDICIONADOR DOVE REGENERACIOIN 200ML",
       "brand": "Dove",
       "category": "Almacén",
-      "image": "assets/products/48667c817e2d29bc2798e73b.jpg",
+      "image": "assets/products/48667c817e2d29bc2798e73b.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1665,7 +1665,7 @@
       "name": "SHAMPOO DOVE REGENERACION 200 ML",
       "brand": "Dove",
       "category": "Almacén",
-      "image": "assets/products/788466401d1ad191ff32673c.jpg",
+      "image": "assets/products/788466401d1ad191ff32673c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1686,7 +1686,7 @@
       "name": "ACEITE NATURA 900ML GIRASOL",
       "brand": "Natura",
       "category": "Almacén",
-      "image": "assets/products/3ecde230494d627adb9ba91f.jpg",
+      "image": "assets/products/3ecde230494d627adb9ba91f.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1696,7 +1696,7 @@
       "name": "ROLLO DE COCINA CARTA BELLA X 3",
       "brand": "Carta Bella",
       "category": "Almacén",
-      "image": "assets/products/1604c9b45653c69ce0a86f56.jpg",
+      "image": "assets/products/1604c9b45653c69ce0a86f56.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1706,7 +1706,7 @@
       "name": "9 DE ORO AZUCARADO",
       "brand": "9 de Oro",
       "category": "Almacén",
-      "image": "assets/products/9oroazucar.jpg",
+      "image": "assets/products/9oroazucar.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1717,7 +1717,7 @@
       "name": "SAL GRUESA 2 ANCLAS",
       "brand": "Dos Anclas",
       "category": "Varios",
-      "image": "assets/products/gruesa2.jpg",
+      "image": "assets/products/gruesa2.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1728,7 +1728,7 @@
       "name": "PIMENTON",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/0aeb4de7c924129a6b0e72e0.jpg",
+      "image": "assets/products/0aeb4de7c924129a6b0e72e0.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1737,7 +1737,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hamburg%2C_Gew%C3%BCrzmuseum%2C_Paprika_edels%C3%BC%C3%9F_aus_Ungarn.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -1746,7 +1746,7 @@
       "name": "POLENTA",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/db0fefa50cee90afa9ebf400.jpg",
+      "image": "assets/products/db0fefa50cee90afa9ebf400.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1755,7 +1755,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Polenta_uncooked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -1764,7 +1764,7 @@
       "name": "FOSFOROS 3 PATITOS",
       "brand": "3 Patitos",
       "category": "Varios",
-      "image": "assets/products/9oroagri.jpg",
+      "image": "assets/products/9oroagri.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1786,7 +1786,7 @@
       "name": "ACONDICIONADOR SEDAL 190 ML",
       "brand": "Sedal",
       "category": "Almacén",
-      "image": "assets/products/2ae8d6e3e82732d3d19089d4.jpg",
+      "image": "assets/products/2ae8d6e3e82732d3d19089d4.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1796,7 +1796,7 @@
       "name": "SBOTELLA APEROL 750ML",
       "brand": "Aperol",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/391fe6aabdb767e22d10ba7c.jpg",
+      "image": "assets/products/391fe6aabdb767e22d10ba7c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1806,7 +1806,7 @@
       "name": "AGUA OXIGENADA SANADROG",
       "brand": "Sanadrog",
       "category": "Almacén",
-      "image": "assets/products/9d57b60b28dde3e8932e6704.jpg",
+      "image": "assets/products/9d57b60b28dde3e8932e6704.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1827,7 +1827,7 @@
       "name": "PLUSBELLE ACONDICIONADOR CERAMIDAS PERLADAS",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/2fe06706d30662a50eb5bbab.jpg",
+      "image": "assets/products/2fe06706d30662a50eb5bbab.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1837,7 +1837,7 @@
       "name": "SALSA PARA POSTRE DE CHOCOLATE",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/8958a069d98a1cbc8c7de5c0.jpg",
+      "image": "assets/products/8958a069d98a1cbc8c7de5c0.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1847,7 +1847,7 @@
       "name": "PASEO CON SEMILLA",
       "brand": "Paseo",
       "category": "Almacén",
-      "image": "assets/products/ba4e2d6661c04f398ef19f02.jpg",
+      "image": "assets/products/ba4e2d6661c04f398ef19f02.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -1856,7 +1856,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/218/013/9375/4.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -1876,7 +1876,7 @@
       "name": "HIGIENOL X4",
       "brand": "Higienol",
       "category": "Almacén",
-      "image": "assets/products/01a34efa80efe76ff1ae88b2.jpg",
+      "image": "assets/products/01a34efa80efe76ff1ae88b2.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1897,7 +1897,7 @@
       "name": "CAÑONCITO DE MEMBRILLO",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/dbca00f1b7e44e3e1d185b19.jpg",
+      "image": "assets/products/dbca00f1b7e44e3e1d185b19.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1907,7 +1907,7 @@
       "name": "COFLER BLOCK MAX",
       "brand": "Cofler",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/f4a6582d1ed7f780b449bcff.jpg",
+      "image": "assets/products/f4a6582d1ed7f780b449bcff.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1917,7 +1917,7 @@
       "name": "LAVANDINA HEROE",
       "brand": "Héroe",
       "category": "Almacén",
-      "image": "assets/products/6862e81ee09e76a20e69bf95.jpg",
+      "image": "assets/products/6862e81ee09e76a20e69bf95.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1938,7 +1938,7 @@
       "name": "HUGGIES PAÑALES X8 G",
       "brand": "Huggies",
       "category": "Almacén",
-      "image": "assets/products/782f2e9a44bed149de5557ca.jpg",
+      "image": "assets/products/782f2e9a44bed149de5557ca.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1959,7 +1959,7 @@
       "name": "CEPITA NARANJA",
       "brand": "Cepita",
       "category": "Bebidas",
-      "image": "assets/products/cepita-naranja-1.jpg",
+      "image": "assets/products/cepita-naranja-1.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -1981,7 +1981,7 @@
       "name": "GIN TONIC 1L",
       "brand": "",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/b1c9ae854275d9a383f4c457.jpg",
+      "image": "assets/products/b1c9ae854275d9a383f4c457.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -1991,7 +1991,7 @@
       "name": "PRESERVATIVOS PRIME ROJO",
       "brand": "Prime",
       "category": "Almacén",
-      "image": "assets/products/9b3bf660853bd9c3e69116ed.jpg",
+      "image": "assets/products/9b3bf660853bd9c3e69116ed.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2001,7 +2001,7 @@
       "name": "LECHE ENTERA",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/33ece096f132f12d94bc1f9f.jpg",
+      "image": "assets/products/33ece096f132f12d94bc1f9f.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2021,7 +2021,7 @@
       "name": "ROCKLETS 20G",
       "brand": "Rocklets",
       "category": "Almacén",
-      "image": "assets/products/rocklet-20.jpg",
+      "image": "assets/products/rocklet-20.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2032,7 +2032,7 @@
       "name": "CORDERO PIEL DE LOBO CABERNET SAUVIGNON",
       "brand": "",
       "category": "Vinos",
-      "image": "assets/products/b783834521650c65b7f42c43.jpg",
+      "image": "assets/products/b783834521650c65b7f42c43.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2042,7 +2042,7 @@
       "name": "TE TARAGUI",
       "brand": "Taragüi",
       "category": "Varios",
-      "image": "assets/products/92d02265fb03d875df23a636.jpg",
+      "image": "assets/products/92d02265fb03d875df23a636.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -2051,7 +2051,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/038/701/3344/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "Foto ilustrativa.",
+        "changes": "Foto ilustrativa. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -2060,7 +2060,7 @@
       "name": "VINAGRE MENOYO 500ML",
       "brand": "Menoyo",
       "category": "Almacén",
-      "image": "assets/products/menoyovina.jpg",
+      "image": "assets/products/menoyovina.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2071,7 +2071,7 @@
       "name": "PILAS DURACEL AAA",
       "brand": "Duracell",
       "category": "Almacén",
-      "image": "assets/products/duracellaa.jpg",
+      "image": "assets/products/duracellaa.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2093,7 +2093,7 @@
       "name": "PALITO HELADO DE AGUA SABOR FRUTILLA",
       "brand": "",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/59fc53a0f19a678cb2e3f80c.jpg",
+      "image": "assets/products/59fc53a0f19a678cb2e3f80c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2103,7 +2103,7 @@
       "name": "MERMELADA DE DURAZNO ARCOR",
       "brand": "Arcor",
       "category": "Almacén",
-      "image": "assets/products/857242593b2bebf65db044e0.jpg",
+      "image": "assets/products/857242593b2bebf65db044e0.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2113,7 +2113,7 @@
       "name": "HUEVOS MEDIA DOCENA",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/20d0f67bf783ce653070d47f.jpg",
+      "image": "assets/products/20d0f67bf783ce653070d47f.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -2122,7 +2122,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Carton_of_eggs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -2131,7 +2131,7 @@
       "name": "CREMA HINDS PIEL EXTRA SECA",
       "brand": "Hinds",
       "category": "Almacén",
-      "image": "assets/products/83177fa609314cb01924b2ef.jpg",
+      "image": "assets/products/83177fa609314cb01924b2ef.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2141,7 +2141,7 @@
       "name": "BIZCOCHO DELCE AROOZ",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/305c8b5b5fd10fc0ba0da901.jpg",
+      "image": "assets/products/305c8b5b5fd10fc0ba0da901.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2151,7 +2151,7 @@
       "name": "ESPONJA DE ACERO",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/05e440440d9742ceb388c4fd.jpg",
+      "image": "assets/products/05e440440d9742ceb388c4fd.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -2160,7 +2160,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/S.O.S_Soap_Pad.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -2180,7 +2180,7 @@
       "name": "GRANIX SALADAS CLASICAS",
       "brand": "Granix",
       "category": "Almacén",
-      "image": "assets/products/dab93f303b66283f29182f72.jpg",
+      "image": "assets/products/dab93f303b66283f29182f72.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2190,7 +2190,7 @@
       "name": "SPRITE 2.25L",
       "brand": "Sprite",
       "category": "Bebidas",
-      "image": "assets/products/sprite-1.jpg",
+      "image": "assets/products/sprite-1.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2201,7 +2201,7 @@
       "name": "SHAMPOO SEDAL 190 ML",
       "brand": "Sedal",
       "category": "Almacén",
-      "image": "assets/products/sedal-10.jpg",
+      "image": "assets/products/sedal-10.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2222,7 +2222,7 @@
       "name": "BOLSAS PARA RESIDUOS X30",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/71c6f3f5ecb60ee35127b9ae.jpg",
+      "image": "assets/products/71c6f3f5ecb60ee35127b9ae.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2232,7 +2232,7 @@
       "name": "GUAYMAYEN TRIPLE NEGRO",
       "brand": "Guaymallén",
       "category": "Almacén",
-      "image": "assets/products/3e19abc1ac4e6d93785450da.jpg",
+      "image": "assets/products/3e19abc1ac4e6d93785450da.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2242,7 +2242,7 @@
       "name": "PAPA POR KILO",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/5e8ce8ad289303304b0927c8.jpg",
+      "image": "assets/products/5e8ce8ad289303304b0927c8.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2252,7 +2252,7 @@
       "name": "INTIMA TAMPONES X8 SUPER",
       "brand": "Íntima",
       "category": "Almacén",
-      "image": "assets/products/66cf5450de3b402962a77cb1.jpg",
+      "image": "assets/products/66cf5450de3b402962a77cb1.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2262,7 +2262,7 @@
       "name": "ACONDICIONADOR DOVE 200ML",
       "brand": "Dove",
       "category": "Almacén",
-      "image": "assets/products/20ae25c7b71b06d7c8b39c42.jpg",
+      "image": "assets/products/20ae25c7b71b06d7c8b39c42.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2272,7 +2272,7 @@
       "name": "CAFE AL COÑAC CUSENIER 20CL",
       "brand": "Cusenier",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/188137077f824fc9fbf3ec71.jpg",
+      "image": "assets/products/188137077f824fc9fbf3ec71.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2282,7 +2282,7 @@
       "name": "PICADILLO DE CARNE",
       "brand": "Swift",
       "category": "Almacén",
-      "image": "assets/products/swift.jpg",
+      "image": "assets/products/swift.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2293,7 +2293,7 @@
       "name": "HILERET CLASICO X250 ML",
       "brand": "Hileret",
       "category": "Varios",
-      "image": "assets/products/hileret.jpg",
+      "image": "assets/products/hileret.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2304,7 +2304,7 @@
       "name": "HAMBURGUESA FINITA X2",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/ea72639ec7350b6463847ff0.jpg",
+      "image": "assets/products/ea72639ec7350b6463847ff0.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2325,7 +2325,7 @@
       "name": "ACEITUNAS NICANOR CON CAROZO 190G",
       "brand": "Nicanor",
       "category": "Varios",
-      "image": "assets/products/ef75c6849fd0757e2ac33397.jpg",
+      "image": "assets/products/ef75c6849fd0757e2ac33397.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2335,7 +2335,7 @@
       "name": "SOBRE SEDAL SHAMPO",
       "brand": "Sedal",
       "category": "Almacén",
-      "image": "assets/products/sedalshamp.jpg",
+      "image": "assets/products/sedalshamp.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2357,7 +2357,7 @@
       "name": "MAROLEO MOÑO",
       "brand": "Marolio",
       "category": "Fideos",
-      "image": "assets/products/247eb3412665b248d1b54952.jpg",
+      "image": "assets/products/247eb3412665b248d1b54952.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2367,7 +2367,7 @@
       "name": "BOTELLA TOMATE 910ML",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/32d75afea0cd45432fab85b1.jpg",
+      "image": "assets/products/32d75afea0cd45432fab85b1.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2377,7 +2377,7 @@
       "name": "MOGUL GOMITAS",
       "brand": "Mogul",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/mogulxtreme.jpg",
+      "image": "assets/products/mogulxtreme.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2388,7 +2388,7 @@
       "name": "TASK TRAPO DE PISO",
       "brand": "Task",
       "category": "Almacén",
-      "image": "assets/products/94259e802f33d267bda39752.jpg",
+      "image": "assets/products/94259e802f33d267bda39752.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2398,7 +2398,7 @@
       "name": "SAVORA",
       "brand": "Savora",
       "category": "Almacén",
-      "image": "assets/products/savora.jpg",
+      "image": "assets/products/savora.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2409,7 +2409,7 @@
       "name": "SALSA LISTA KNORR POMAROLA",
       "brand": "Knorr",
       "category": "Varios",
-      "image": "assets/products/pomaknor.png",
+      "image": "assets/products/pomaknor.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2420,7 +2420,7 @@
       "name": "POETT SOLO PARA TI",
       "brand": "Poett",
       "category": "Almacén",
-      "image": "assets/products/7189388b9c82a8e2c82e180d.jpg",
+      "image": "assets/products/7189388b9c82a8e2c82e180d.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2430,7 +2430,7 @@
       "name": "BAGGIO MIX FRUTAL 1L",
       "brand": "Baggio",
       "category": "Bebidas",
-      "image": "assets/products/bagio-mix-1.jpg",
+      "image": "assets/products/bagio-mix-1.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2441,7 +2441,7 @@
       "name": "9 DE ORO AGRIDULCE",
       "brand": "9 de Oro",
       "category": "Almacén",
-      "image": "assets/products/9oroagri.jpg",
+      "image": "assets/products/9oroagri.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2452,7 +2452,7 @@
       "name": "COLGATE DENTIFRICO",
       "brand": "Colgate",
       "category": "Almacén",
-      "image": "assets/products/41efe97f88981ccc4abf5a5a.jpg",
+      "image": "assets/products/41efe97f88981ccc4abf5a5a.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2462,7 +2462,7 @@
       "name": "TALLARIN MATARAZZO",
       "brand": "Matarazzo",
       "category": "Varios",
-      "image": "assets/products/tallmataraz.jpg",
+      "image": "assets/products/tallmataraz.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2484,7 +2484,7 @@
       "name": "VELAS CODE X2",
       "brand": "Code",
       "category": "Almacén",
-      "image": "assets/products/f7637d370327100ff4fd1938.jpg",
+      "image": "assets/products/f7637d370327100ff4fd1938.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2494,7 +2494,7 @@
       "name": "TUALLITAS LINA NOCTURNAS",
       "brand": "Lina",
       "category": "Almacén",
-      "image": "assets/products/fb4ff7180cbeb67770e050c5.jpg",
+      "image": "assets/products/fb4ff7180cbeb67770e050c5.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2504,7 +2504,7 @@
       "name": "ALFAJOR OREO",
       "brand": "Oreo",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/5ab09397ff58bd5793d94986.jpg",
+      "image": "assets/products/5ab09397ff58bd5793d94986.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2514,7 +2514,7 @@
       "name": "KRACHITOS CHIZITOS 125G",
       "brand": "Krachitos",
       "category": "Almacén",
-      "image": "assets/products/f136d262c4cfc4419c5aa281.jpg",
+      "image": "assets/products/f136d262c4cfc4419c5aa281.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2524,7 +2524,7 @@
       "name": "COCA ZERO 600ML",
       "brand": "Coca-Cola",
       "category": "Bebidas",
-      "image": "assets/products/b5384816dc3871226f2a26ec.jpg",
+      "image": "assets/products/b5384816dc3871226f2a26ec.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2534,7 +2534,7 @@
       "name": "CAFE COÑAC TRES FLUMAS",
       "brand": "",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/a9b2340874ca6b9a6ad6462f.jpg",
+      "image": "assets/products/a9b2340874ca6b9a6ad6462f.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2544,7 +2544,7 @@
       "name": "SUAVIZANTE DE ROPA HEROE",
       "brand": "Héroe",
       "category": "Almacén",
-      "image": "assets/products/926c040e55510ad464df61ec.jpg",
+      "image": "assets/products/926c040e55510ad464df61ec.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2554,7 +2554,7 @@
       "name": "YERBA MATE MAROLIO",
       "brand": "Marolio",
       "category": "Almacén",
-      "image": "assets/products/yerbamarolio.jpg",
+      "image": "assets/products/yerbamarolio.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2565,7 +2565,7 @@
       "name": "CHOCOLATE HAMLET ALMENDRAS Y MANI 45G",
       "brand": "Hamlet",
       "category": "Almacén",
-      "image": "assets/products/hamal.jpg",
+      "image": "assets/products/hamal.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2598,7 +2598,7 @@
       "name": "PLUSBELLE ACONDICIONADOR HIDRATACION CON ACEITE DE PALTA Y TE VERDE",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/aea219b4fab529c70de23b5c.jpg",
+      "image": "assets/products/aea219b4fab529c70de23b5c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2608,7 +2608,7 @@
       "name": "NESCAFE DOLCA SUEVE 100 GRAMOS",
       "brand": "Nescafé",
       "category": "Varios",
-      "image": "assets/products/083648235cb595f1e68800dc.jpg",
+      "image": "assets/products/083648235cb595f1e68800dc.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2618,7 +2618,7 @@
       "name": "CHOCOLATADA TREGAR",
       "brand": "Tregar",
       "category": "Bebidas",
-      "image": "assets/products/choco-tregar-1l.jpg",
+      "image": "assets/products/choco-tregar-1l.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2629,7 +2629,7 @@
       "name": "ESPONJA NEGRA",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/2369c42ba9055fffa71ef80f.jpg",
+      "image": "assets/products/2369c42ba9055fffa71ef80f.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2639,7 +2639,7 @@
       "name": "GILLETTE 3 HOJAS GRIS",
       "brand": "Gillette",
       "category": "Almacén",
-      "image": "assets/products/c30fcba82e907dc8fda65030.jpg",
+      "image": "assets/products/c30fcba82e907dc8fda65030.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2649,7 +2649,7 @@
       "name": "PITUZAS JALEA FRAMBUESA",
       "brand": "Pitusas",
       "category": "Varios",
-      "image": "assets/products/pitframbu.jpg",
+      "image": "assets/products/pitframbu.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2660,7 +2660,7 @@
       "name": "ESCARBADIENTES DESAFIO",
       "brand": "Desafío",
       "category": "Almacén",
-      "image": "assets/products/6da6d85bba81d744d0ae35c4.jpg",
+      "image": "assets/products/6da6d85bba81d744d0ae35c4.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2681,7 +2681,7 @@
       "name": "CASALIVA ACEITE DE GIRASOL 900ML",
       "brand": "Casaliva",
       "category": "Almacén",
-      "image": "assets/products/da9b4bc56b774c204c465bfc.jpg",
+      "image": "assets/products/da9b4bc56b774c204c465bfc.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2691,7 +2691,7 @@
       "name": "CINDOR 200ML",
       "brand": "Cindor",
       "category": "Bebidas",
-      "image": "assets/products/cindor-200.jpg",
+      "image": "assets/products/cindor-200.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2702,7 +2702,7 @@
       "name": "DETERGENTE HEROE 300ML",
       "brand": "Héroe",
       "category": "Almacén",
-      "image": "assets/products/977d9b0e4357d728bb103949.jpg",
+      "image": "assets/products/977d9b0e4357d728bb103949.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2712,7 +2712,7 @@
       "name": "DESODORANTE PARA PISO",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/13218e1eef9dfa96e6db5a8a.jpg",
+      "image": "assets/products/13218e1eef9dfa96e6db5a8a.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2722,7 +2722,7 @@
       "name": "SPAGHETTI BARILLA NO. 5",
       "brand": "Barilla",
       "category": "Fideos",
-      "image": "assets/products/92f7102fceecbe14b840e1cd.jpg",
+      "image": "assets/products/92f7102fceecbe14b840e1cd.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2732,7 +2732,7 @@
       "name": "LAVANDINA ODEX",
       "brand": "Odex",
       "category": "Almacén",
-      "image": "assets/products/4829233661ea722e672ce01a.jpg",
+      "image": "assets/products/4829233661ea722e672ce01a.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2742,7 +2742,7 @@
       "name": "MANTECADITAS",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/d481e6bc2329e66eee1401ea.jpg",
+      "image": "assets/products/d481e6bc2329e66eee1401ea.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2774,7 +2774,7 @@
       "name": "LOMO DE ATUN GOMES DA COSTA X 170G",
       "brand": "Gomes da Costa",
       "category": "Almacén",
-      "image": "assets/products/f447a4e95af518015b8a56b4.jpg",
+      "image": "assets/products/f447a4e95af518015b8a56b4.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -2783,7 +2783,7 @@
         "imageUrl": "https://images.openfoodfacts.net/images/products/789/116/783/1179/front_es.3.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -2792,7 +2792,7 @@
       "name": "PAÑALES HUGGIES X8 XXG",
       "brand": "Huggies",
       "category": "Almacén",
-      "image": "assets/products/80d6902e29f2e562e225ab01.jpg",
+      "image": "assets/products/80d6902e29f2e562e225ab01.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2802,7 +2802,7 @@
       "name": "RASTA BLANCO",
       "brand": "Rasta",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/rastablanc.jpg",
+      "image": "assets/products/rastablanc.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2813,7 +2813,7 @@
       "name": "PAN HAMBURGUESA GRANDE X4",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/434a3d4a6f9ccd5e687b2788.jpg",
+      "image": "assets/products/434a3d4a6f9ccd5e687b2788.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2823,7 +2823,7 @@
       "name": "MEREMELADA DE FLUTILLA MOLTO",
       "brand": "Molto",
       "category": "Almacén",
-      "image": "assets/products/ee44f98e487c4633afae174b.jpg",
+      "image": "assets/products/ee44f98e487c4633afae174b.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2844,7 +2844,7 @@
       "name": "MANAOS COLA 2.25L",
       "brand": "Manaos",
       "category": "Bebidas",
-      "image": "assets/products/478cc3d0bf1595ad5f352286.jpg",
+      "image": "assets/products/478cc3d0bf1595ad5f352286.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2854,7 +2854,7 @@
       "name": "DOS CORAZONES",
       "brand": "Dos Corazones",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/623cbb124b3e51625abfbe1c.jpeg",
+      "image": "assets/products/623cbb124b3e51625abfbe1c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2864,7 +2864,7 @@
       "name": "PALITO HELADO FRUTILLA CREMA",
       "brand": "",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/6948c36bdf618ae168769427.jpg",
+      "image": "assets/products/6948c36bdf618ae168769427.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2874,7 +2874,7 @@
       "name": "MANTECA LA PAULINA 100G",
       "brand": "La Paulina",
       "category": "Varios",
-      "image": "assets/products/manteca.jpg",
+      "image": "assets/products/manteca.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2885,7 +2885,7 @@
       "name": "CHESTERFIELD MENTOLADO X20U",
       "brand": "Chesterfield",
       "category": "Almacén",
-      "image": "assets/products/fe41b8c193594c4620fec5ff.jpg",
+      "image": "assets/products/fe41b8c193594c4620fec5ff.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2895,7 +2895,7 @@
       "name": "ALFAJOR MATILDA",
       "brand": "Matilda",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/d62dd37b1aa550adb6b631f8.jpg",
+      "image": "assets/products/d62dd37b1aa550adb6b631f8.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2905,7 +2905,7 @@
       "name": "SPRITE ZERO 2.25L",
       "brand": "Sprite",
       "category": "Bebidas",
-      "image": "assets/products/sprite-zero-1.jpg",
+      "image": "assets/products/sprite-zero-1.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -2916,7 +2916,7 @@
       "name": "IMPULSE PINK",
       "brand": "Impulse",
       "category": "Almacén",
-      "image": "assets/products/d3845a13897c99d829ca1b29.jpg",
+      "image": "assets/products/d3845a13897c99d829ca1b29.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2926,7 +2926,7 @@
       "name": "MENTHONEGRO",
       "brand": "",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/56a1fb62dad51fdc1a990fff.jpg",
+      "image": "assets/products/56a1fb62dad51fdc1a990fff.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2947,7 +2947,7 @@
       "name": "JABON PLUSBELLE JAZMIN",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/eb274e554a828795c4e8942d.jpg",
+      "image": "assets/products/eb274e554a828795c4e8942d.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2968,7 +2968,7 @@
       "name": "PRESERVATIVOS PRIME VERDE",
       "brand": "Prime",
       "category": "Almacén",
-      "image": "assets/products/040e9432f8ffc5fe7bb06e41.jpg",
+      "image": "assets/products/040e9432f8ffc5fe7bb06e41.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2978,7 +2978,7 @@
       "name": "JORGELIN NEGRO",
       "brand": "Jorgelín",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/b83be1ae0c38ef69927b5e00.jpg",
+      "image": "assets/products/b83be1ae0c38ef69927b5e00.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -2999,7 +2999,7 @@
       "name": "MOLTO RIGATTI",
       "brand": "Molto",
       "category": "Varios",
-      "image": "assets/products/moltorigat.jpg",
+      "image": "assets/products/moltorigat.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3010,7 +3010,7 @@
       "name": "CAFE AL COÑAC TRES PLUMAS 750ML",
       "brand": "Tres Plumas",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/507816e3eb6e367694a835a7.jpg",
+      "image": "assets/products/507816e3eb6e367694a835a7.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3020,7 +3020,7 @@
       "name": "PLUSBELLE SHAMPOO CERAMIDAS PERLADAS",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/c5a82dca0e4fae5f572afbd5.jpg",
+      "image": "assets/products/c5a82dca0e4fae5f572afbd5.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3030,7 +3030,7 @@
       "name": "ALIMENTO DE GATO 1K",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/7394f84abc208c78eebf98e8.jpg",
+      "image": "assets/products/7394f84abc208c78eebf98e8.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3040,7 +3040,7 @@
       "name": "FOCO LUZ CALIDA 40W",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/93bf1685e64b96e61b850fc6.jpg",
+      "image": "assets/products/93bf1685e64b96e61b850fc6.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3050,7 +3050,7 @@
       "name": "CALDO DE VERDURA",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/6aec8d25c01333a85e0b0c95.jpg",
+      "image": "assets/products/6aec8d25c01333a85e0b0c95.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3060,7 +3060,7 @@
       "name": "PALITO HELADO CREMA AMERICANA",
       "brand": "",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/18d3bc437c2d2369c5ce22fb.jpg",
+      "image": "assets/products/18d3bc437c2d2369c5ce22fb.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3069,7 +3069,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/058/011/2394/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "Foto ilustrativa. Imagen rotada 90 grados a la izquierda y guardada nuevamente en JPEG. Además, se rotó 180 grados y se guardó nuevamente en JPEG.",
+        "changes": "Foto ilustrativa. Imagen rotada 90 grados a la izquierda y guardada nuevamente en JPEG. Además, se rotó 180 grados y se guardó nuevamente en JPEG. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -3089,7 +3089,7 @@
       "name": "ALIMENTO PARA PERRO X1KILO",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/75649678767867fd80e6a913.jpg",
+      "image": "assets/products/75649678767867fd80e6a913.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3110,7 +3110,7 @@
       "name": "MAROLEO SALVADO X 3",
       "brand": "Marolio",
       "category": "Almacén",
-      "image": "assets/products/4622e03f924e465de2d4aea1.jpg",
+      "image": "assets/products/4622e03f924e465de2d4aea1.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3120,7 +3120,7 @@
       "name": "SPAGHETTI SANTA ISABEL 500G",
       "brand": "Santa Isabel",
       "category": "Varios",
-      "image": "assets/products/55f39cabef2309f9de980950.jpg",
+      "image": "assets/products/55f39cabef2309f9de980950.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3130,7 +3130,7 @@
       "name": "GARNIER CASTAÑO CLARO",
       "brand": "Garnier",
       "category": "Almacén",
-      "image": "assets/products/a5aaa29dc89f3331b51c36ea.jpg",
+      "image": "assets/products/a5aaa29dc89f3331b51c36ea.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3172,7 +3172,7 @@
       "name": "TASK FRANELA",
       "brand": "Task",
       "category": "Almacén",
-      "image": "assets/products/9b9dcf2e26c824ea75faf49c.jpg",
+      "image": "assets/products/9b9dcf2e26c824ea75faf49c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3182,7 +3182,7 @@
       "name": "PANCHOS",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/91ed00f7869085833851a342.jpg",
+      "image": "assets/products/91ed00f7869085833851a342.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3191,7 +3191,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Hotdog_-_Evan_Swigart.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -3200,7 +3200,7 @@
       "name": "GALLETITAS TODDI 126",
       "brand": "Toddy",
       "category": "Almacén",
-      "image": "assets/products/toddy1256.jpg",
+      "image": "assets/products/toddy1256.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3211,7 +3211,7 @@
       "name": "PAPAS FRITAS KRACHITOS 55G",
       "brand": "Krachitos",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/b7e3849b5a13fcc081d2a28f.jpg",
+      "image": "assets/products/b7e3849b5a13fcc081d2a28f.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3220,7 +3220,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/452/086/8914/2.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "Foto ilustrativa.",
+        "changes": "Foto ilustrativa. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -3229,7 +3229,7 @@
       "name": "JORGITO NEGRO 55G",
       "brand": "Jorgito",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/jorgitonegro.jpg",
+      "image": "assets/products/jorgitonegro.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3240,7 +3240,7 @@
       "name": "MATE COCIDO TARAGUI",
       "brand": "Taragüi",
       "category": "Varios",
-      "image": "assets/products/b7ff6660f39b73b032ae6234.jpg",
+      "image": "assets/products/b7ff6660f39b73b032ae6234.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3249,7 +3249,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/038/700/0849/2.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -3258,7 +3258,7 @@
       "name": "LUZ FRIA 75W",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/e8584b364c5a93647443489c.jpg",
+      "image": "assets/products/e8584b364c5a93647443489c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3268,7 +3268,7 @@
       "name": "PRESERVATIVOS PRIME NEGRO",
       "brand": "Prime",
       "category": "Almacén",
-      "image": "assets/products/4462000e530a8c5b7af302eb.jpg",
+      "image": "assets/products/4462000e530a8c5b7af302eb.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3289,7 +3289,7 @@
       "name": "VOCACION ACARAMELADAS",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/a13c49bf516f48815dcdabba.jpg",
+      "image": "assets/products/a13c49bf516f48815dcdabba.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3321,7 +3321,7 @@
       "name": "SPRITE ZERO 600ML",
       "brand": "Sprite",
       "category": "Bebidas",
-      "image": "assets/products/sprite-zero-600.jpg",
+      "image": "assets/products/sprite-zero-600.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3332,7 +3332,7 @@
       "name": "PHILIPMORRIS X10 MENTOLADO",
       "brand": "Philip Morris",
       "category": "Almacén",
-      "image": "assets/products/68ee4c5a7c7e9bbbf8ea8900.jpg",
+      "image": "assets/products/68ee4c5a7c7e9bbbf8ea8900.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3353,7 +3353,7 @@
       "name": "REDPOINT X 20",
       "brand": "Red Point",
       "category": "Almacén",
-      "image": "assets/products/ac5c3fc0f13c78ede63cb2aa.jpg",
+      "image": "assets/products/ac5c3fc0f13c78ede63cb2aa.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3363,7 +3363,7 @@
       "name": "LINA TOALLITAS X8",
       "brand": "Lina",
       "category": "Almacén",
-      "image": "assets/products/118c5a8c51cd1e07529f964b.jpg",
+      "image": "assets/products/118c5a8c51cd1e07529f964b.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3373,7 +3373,7 @@
       "name": "JABON PLUSBELLE F ROSA",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/d21ca87906b547b0349bb7f2.jpg",
+      "image": "assets/products/d21ca87906b547b0349bb7f2.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3383,7 +3383,7 @@
       "name": "FRUTIGRAN AVENA Y PASAS",
       "brand": "Frutigran",
       "category": "Almacén",
-      "image": "assets/products/ae2f7b2043ecf47cf4522faa.jpg",
+      "image": "assets/products/ae2f7b2043ecf47cf4522faa.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3393,7 +3393,7 @@
       "name": "SALCHICHAS VIENISIMA X 6 U",
       "brand": "Vienísima",
       "category": "Almacén",
-      "image": "assets/products/vienisima6.jpg",
+      "image": "assets/products/vienisima6.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3437,7 +3437,7 @@
       "name": "GANCIA 1.25L",
       "brand": "Gancia",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/1867765a53774d1f38d3d33c.jpg",
+      "image": "assets/products/1867765a53774d1f38d3d33c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3447,7 +3447,7 @@
       "name": "CHOCOLATE HAMLET BICOLOR 42G",
       "brand": "Hamlet",
       "category": "Almacén",
-      "image": "assets/products/hambic.png",
+      "image": "assets/products/hambic.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3458,7 +3458,7 @@
       "name": "100G JAMÓN",
       "brand": "",
       "category": "Fiambrería",
-      "image": "assets/products/0b97abc65c218b1ae878c115.jpg",
+      "image": "assets/products/0b97abc65c218b1ae878c115.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3468,7 +3468,7 @@
       "name": "AQUARIUS POMELO ROSADO 600ML",
       "brand": "Aquarius",
       "category": "Bebidas",
-      "image": "assets/products/6f52e0da9c63a0532cb3d817.jpg",
+      "image": "assets/products/6f52e0da9c63a0532cb3d817.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3488,7 +3488,7 @@
       "name": "DULCE DE LECHE",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/43243f87c0903f01ec2a71fa.jpg",
+      "image": "assets/products/43243f87c0903f01ec2a71fa.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3498,7 +3498,7 @@
       "name": "LATA DE DURAZNO ABETO 820ML",
       "brand": "Abeto",
       "category": "Varios",
-      "image": "assets/products/2373d89597cf63a49ee31463.jpg",
+      "image": "assets/products/2373d89597cf63a49ee31463.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3508,7 +3508,7 @@
       "name": "KETCHUP HELLMANNS",
       "brand": "Hellmann's",
       "category": "Almacén",
-      "image": "assets/products/hellmansket.jpg",
+      "image": "assets/products/hellmansket.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3519,7 +3519,7 @@
       "name": "MERENGADAS",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/mereng.jpg",
+      "image": "assets/products/mereng.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3530,7 +3530,7 @@
       "name": "CONDIMENTO DE CARNE",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/condicar.png",
+      "image": "assets/products/condicar.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3552,7 +3552,7 @@
       "name": "HORMIGA NEGRA MALBEC",
       "brand": "Hormiga Negra",
       "category": "Vinos",
-      "image": "assets/products/0dc3c0de6e89ee4dbeafee71.jpg",
+      "image": "assets/products/0dc3c0de6e89ee4dbeafee71.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3562,7 +3562,7 @@
       "name": "FASTIX",
       "brand": "Fastix",
       "category": "Almacén",
-      "image": "assets/products/dd5f990d81fe876fa8526fc6.jpg",
+      "image": "assets/products/dd5f990d81fe876fa8526fc6.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3572,7 +3572,7 @@
       "name": "PEPITOS",
       "brand": "Pepitos",
       "category": "Varios",
-      "image": "assets/products/pepitos.jpg",
+      "image": "assets/products/pepitos.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3594,7 +3594,7 @@
       "name": "ARVEJAS INCA",
       "brand": "Inca",
       "category": "Varios",
-      "image": "assets/products/7e8c1c23f1a9e917b3423d47.jpg",
+      "image": "assets/products/7e8c1c23f1a9e917b3423d47.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3603,7 +3603,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/079/012/0257/7.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -3612,7 +3612,7 @@
       "name": "GALLETITAS ANILLOS AZUCARADOS GAONA 210G",
       "brand": "Gaona",
       "category": "Almacén",
-      "image": "assets/products/600dc0090f0831a86a15e1c9.jpg",
+      "image": "assets/products/600dc0090f0831a86a15e1c9.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3622,7 +3622,7 @@
       "name": "SPEED",
       "brand": "Speed",
       "category": "Bebidas",
-      "image": "assets/products/spid.jpg",
+      "image": "assets/products/spid.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3643,7 +3643,7 @@
       "name": "COCA COLA 600ML",
       "brand": "Coca-Cola",
       "category": "Bebidas",
-      "image": "assets/products/coca-cola-600.jpg",
+      "image": "assets/products/coca-cola-600.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3654,7 +3654,7 @@
       "name": "MANAOS LIMA LIMON 2.25L",
       "brand": "Manaos",
       "category": "Bebidas",
-      "image": "assets/products/4ccefb8feee59601106f58e5.jpg",
+      "image": "assets/products/4ccefb8feee59601106f58e5.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3664,7 +3664,7 @@
       "name": "HARINA 000 CAÑUELAS",
       "brand": "Cañuelas",
       "category": "Varios",
-      "image": "assets/products/canu000.jpg",
+      "image": "assets/products/canu000.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3697,7 +3697,7 @@
       "name": "GILLETTE AZUL 2 HOJAS",
       "brand": "Gillette",
       "category": "Almacén",
-      "image": "assets/products/07cc77c59c8def64e8122f9d.jpg",
+      "image": "assets/products/07cc77c59c8def64e8122f9d.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3706,7 +3706,7 @@
         "imageUrl": "https://images.openbeautyfacts.org/images/products/770/201/846/7242/front_en.5.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -3715,7 +3715,7 @@
       "name": "PAN DE PANCHO",
       "brand": "",
       "category": "Panadería",
-      "image": "assets/products/139ff3926e703f1974d9f856.jpg",
+      "image": "assets/products/139ff3926e703f1974d9f856.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3724,7 +3724,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Homemade_whole_wheat_hot_dog_buns.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY 2.0",
         "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa de producto sin marca especificada; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -3733,7 +3733,7 @@
       "name": "CARBON CHICO",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/749c9b10c6de3986e58b1d7f.jpg",
+      "image": "assets/products/749c9b10c6de3986e58b1d7f.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3743,7 +3743,7 @@
       "name": "MARLBORO COMUN",
       "brand": "Marlboro",
       "category": "Almacén",
-      "image": "assets/products/0d92028f45b5a7f7fa8ad663.jpg",
+      "image": "assets/products/0d92028f45b5a7f7fa8ad663.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3764,7 +3764,7 @@
       "name": "YERBA CBC HIRBAS 500G",
       "brand": "CBC",
       "category": "Almacén",
-      "image": "assets/products/9d782d557ed1acfaff9d65ed.jpg",
+      "image": "assets/products/9d782d557ed1acfaff9d65ed.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3796,7 +3796,7 @@
       "name": "CREMA PARA COCINAR",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/crema.jpg",
+      "image": "assets/products/crema.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3807,7 +3807,7 @@
       "name": "FANTA 600ML",
       "brand": "Fanta",
       "category": "Bebidas",
-      "image": "assets/products/fanta-600.jpg",
+      "image": "assets/products/fanta-600.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3818,7 +3818,7 @@
       "name": "MOSTOCHOL 308",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/7a6e187af9df516e96e1292c.jpg",
+      "image": "assets/products/7a6e187af9df516e96e1292c.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3828,7 +3828,7 @@
       "name": "LAVANDINA AYUDIN",
       "brand": "Ayudín",
       "category": "Almacén",
-      "image": "assets/products/lavanayudin.jpg",
+      "image": "assets/products/lavanayudin.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3839,7 +3839,7 @@
       "name": "NOSOTRAS TAMPON MEDIANO",
       "brand": "Nosotras",
       "category": "Varios",
-      "image": "assets/products/9de14ad6bb43f8b0cb291bf5.jpg",
+      "image": "assets/products/9de14ad6bb43f8b0cb291bf5.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3871,7 +3871,7 @@
       "name": "CHOCOLATE AGUILA TAZA",
       "brand": "Águila",
       "category": "Almacén",
-      "image": "assets/products/7b7cb3348233277cbce86101.jpg",
+      "image": "assets/products/7b7cb3348233277cbce86101.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3892,7 +3892,7 @@
       "name": "ACEITUNA CASTELL DESCAROZADA",
       "brand": "Castell",
       "category": "Varios",
-      "image": "assets/products/c8fa28573425277cd4618ca3.jpg",
+      "image": "assets/products/c8fa28573425277cd4618ca3.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3901,7 +3901,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/167/590/8946/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -3910,7 +3910,7 @@
       "name": "MELLIZAS",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/melli.jpg",
+      "image": "assets/products/melli.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -3921,7 +3921,7 @@
       "name": "PRESERVATIVOS PRIME GRIS",
       "brand": "Prime",
       "category": "Almacén",
-      "image": "assets/products/7887109d91414f03e1ef340d.jpg",
+      "image": "assets/products/7887109d91414f03e1ef340d.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3931,7 +3931,7 @@
       "name": "PLUSBELLE SHAMPOO OLEO DE ARGAN Y MACADAMIA",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/a9c40257350be2c34d15750d.jpg",
+      "image": "assets/products/a9c40257350be2c34d15750d.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3941,7 +3941,7 @@
       "name": "POETT SUAVIDAD DE ALGODON",
       "brand": "Poett",
       "category": "Almacén",
-      "image": "assets/products/41c7082073bf8c8944c2e263.jpg",
+      "image": "assets/products/41c7082073bf8c8944c2e263.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -3950,7 +3950,7 @@
         "imageUrl": "https://images.openproductsfacts.org/images/products/779/325/300/2176/front_es.8.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -3959,7 +3959,7 @@
       "name": "VINO ALMA MORA",
       "brand": "Alma Mora",
       "category": "Vinos",
-      "image": "assets/products/8305b0d19992d88559bdf623.jpg",
+      "image": "assets/products/8305b0d19992d88559bdf623.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3980,7 +3980,7 @@
       "name": "ALMA MORA MALBEC",
       "brand": "Alma Mora",
       "category": "Vinos",
-      "image": "assets/products/170a5abb3f2ae0db932129e5.jpg",
+      "image": "assets/products/170a5abb3f2ae0db932129e5.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -3990,7 +3990,7 @@
       "name": "FRUTIGRAN CHIP CHOCOLATE",
       "brand": "Frutigran",
       "category": "Almacén",
-      "image": "assets/products/d4a24629e85afe1bece98d92.jpg",
+      "image": "assets/products/d4a24629e85afe1bece98d92.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4000,7 +4000,7 @@
       "name": "DEDALITOS SANTA ISABEL",
       "brand": "Santa Isabel",
       "category": "Fideos",
-      "image": "assets/products/0ea31ee191cc87709fcfc166.jpg",
+      "image": "assets/products/0ea31ee191cc87709fcfc166.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4010,7 +4010,7 @@
       "name": "QUILMES CLASICA",
       "brand": "Quilmes",
       "category": "Bebidas alcohólicas",
-      "image": "assets/products/Quilmes-clasica.jpg",
+      "image": "assets/products/Quilmes-clasica.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -4021,7 +4021,7 @@
       "name": "MUZARELLA MEDIO K",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/db2dc39ba487384512ce8dce.jpg",
+      "image": "assets/products/db2dc39ba487384512ce8dce.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4042,7 +4042,7 @@
       "name": "LA GOTITA",
       "brand": "La Gotita",
       "category": "Varios",
-      "image": "assets/products/86dd7a0b4cea1552bd198894.jpg",
+      "image": "assets/products/86dd7a0b4cea1552bd198894.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -4051,7 +4051,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/000/007/791/7188/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -4060,7 +4060,7 @@
       "name": "PITUZAS MOUSE CHOCOLATE",
       "brand": "Pitusas",
       "category": "Almacén",
-      "image": "assets/products/pitu160choco.jpg",
+      "image": "assets/products/pitu160choco.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -4082,7 +4082,7 @@
       "name": "POETT LIMPIADOR Y AROMATIZANTE SUAVIDAD DE ALGODON",
       "brand": "Poett",
       "category": "Almacén",
-      "image": "assets/products/44f241c5995300d41d2bfaad.jpg",
+      "image": "assets/products/44f241c5995300d41d2bfaad.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4114,7 +4114,7 @@
       "name": "CARGADOR RAPIDO FICHA C",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/fichac.png",
+      "image": "assets/products/fichac.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -4136,7 +4136,7 @@
       "name": "SHAMPOO PANTENE LISO INFINITO 200 ML",
       "brand": "Pantene",
       "category": "Almacén",
-      "image": "assets/products/593ac0c4a74e8de160228e42.jpg",
+      "image": "assets/products/593ac0c4a74e8de160228e42.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4146,7 +4146,7 @@
       "name": "DESODORANTE REXONA 150 ML EDICION LIMITADA",
       "brand": "Rexona",
       "category": "Almacén",
-      "image": "assets/products/eb1b680d0e3e8db044576d4a.jpg",
+      "image": "assets/products/eb1b680d0e3e8db044576d4a.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4156,7 +4156,7 @@
       "name": "PAN HAMBURGUESA CHICO",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/ceae00693c1ed5f934433340.jpg",
+      "image": "assets/products/ceae00693c1ed5f934433340.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -4165,7 +4165,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hamburger_buns_at_BJBF_2026_20260503154048.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -4185,7 +4185,7 @@
       "name": "JABON LIQUIDO ESENCIAL",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/78d0c8486a35da47aca1429d.jpg",
+      "image": "assets/products/78d0c8486a35da47aca1429d.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4195,7 +4195,7 @@
       "name": "LINA TOALLITAS NOCTURNAS X8",
       "brand": "Lina",
       "category": "Almacén",
-      "image": "assets/products/00a406f7cce72c8fcf03c3ea.jpg",
+      "image": "assets/products/00a406f7cce72c8fcf03c3ea.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4216,7 +4216,7 @@
       "name": "ARROZ X 500 G",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/3085b8a4be20b9ebb17cf3aa.jpg",
+      "image": "assets/products/3085b8a4be20b9ebb17cf3aa.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4226,7 +4226,7 @@
       "name": "SUAVIZANTE DE ROPA VIVERE",
       "brand": "Vivere",
       "category": "Almacén",
-      "image": "assets/products/55b665961a21735c04cb14a9.jpg",
+      "image": "assets/products/55b665961a21735c04cb14a9.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -4235,7 +4235,7 @@
         "imageUrl": "https://openfoodfacts-images.s3.eu-west-3.amazonaws.com/data/779/129/079/3750/1.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -4255,7 +4255,7 @@
       "name": "PAPAS MAROLIO",
       "brand": "Marolio",
       "category": "Kiosco / Dulces / Alfajores",
-      "image": "assets/products/papamarolio.jpg",
+      "image": "assets/products/papamarolio.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -4266,7 +4266,7 @@
       "name": "CAFE DE COLAR BONAFIDE X 250 GRAMOS",
       "brand": "Bonafide",
       "category": "Almacén",
-      "image": "assets/products/bonafideintenso.jpg",
+      "image": "assets/products/bonafideintenso.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -4277,7 +4277,7 @@
       "name": "CIF LIMPIADOR LIQUIDO VIDRIOS Y MULTIUSO",
       "brand": "Cif",
       "category": "Almacén",
-      "image": "assets/products/1e0969cc9b63aab5ab4b7285.jpg",
+      "image": "assets/products/1e0969cc9b63aab5ab4b7285.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4287,7 +4287,7 @@
       "name": "JUGO CEPITA 200ML",
       "brand": "Cepita",
       "category": "Bebidas",
-      "image": "assets/products/cepita-200.jpg",
+      "image": "assets/products/cepita-200.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -4298,7 +4298,7 @@
       "name": "PAÑALES HUGGIES X8 XG",
       "brand": "Huggies",
       "category": "Almacén",
-      "image": "assets/products/782f2e9a44bed149de5557ca.jpg",
+      "image": "assets/products/782f2e9a44bed149de5557ca.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4308,7 +4308,7 @@
       "name": "JABON PLUSBELLE COCO Y VAINILLA",
       "brand": "Plusbelle",
       "category": "Almacén",
-      "image": "assets/products/f75d788ec9e61cb05da22cde.jpg",
+      "image": "assets/products/f75d788ec9e61cb05da22cde.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4318,7 +4318,7 @@
       "name": "SALAMÍN",
       "brand": "",
       "category": "Fiambrería",
-      "image": "assets/products/872c380264ee34b3b29c2270.jpg",
+      "image": "assets/products/872c380264ee34b3b29c2270.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -4327,7 +4327,7 @@
         "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Salam%C3%ADn_estilo_tucumano.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons.",
+        "changes": "Foto ilustrativa; imagen redimensionada por Wikimedia Commons. Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": true
       }
     },
@@ -4336,7 +4336,7 @@
       "name": "PAPAFRITAS CORTE AMERICANO CHACHITOS DE 50G",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/a8f769309cdf6c6e3e8366fb.jpg",
+      "image": "assets/products/a8f769309cdf6c6e3e8366fb.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4346,7 +4346,7 @@
       "name": "PROVENSAL 537",
       "brand": "",
       "category": "Varios",
-      "image": "assets/products/4bbf8dc8c7be6a5d47f33aef.jpg",
+      "image": "assets/products/4bbf8dc8c7be6a5d47f33aef.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4356,7 +4356,7 @@
       "name": "SMIRNOFF ICE 473ML",
       "brand": "Smirnoff",
       "category": "Latas",
-      "image": "assets/products/7b0e22e26ecd6327cc273890.jpg",
+      "image": "assets/products/7b0e22e26ecd6327cc273890.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4366,7 +4366,7 @@
       "name": "GARNIER RUBIO CLARO",
       "brand": "Garnier",
       "category": "Almacén",
-      "image": "assets/products/d0771c55c5f8cf861a2b8a23.jpg",
+      "image": "assets/products/d0771c55c5f8cf861a2b8a23.webp",
       "price": null,
       "stock": null,
       "credit": {
@@ -4375,7 +4375,7 @@
         "imageUrl": "https://images.openbeautyfacts.org/images/products/360/054/137/5758/front_es.4.400.jpg",
         "license": "CC BY-SA 3.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "changes": "",
+        "changes": "Imagen optimizada (WebP, hasta 800 px) por Favela Almacén.",
         "illustrative": false
       }
     },
@@ -4384,7 +4384,7 @@
       "name": "RAID TABLETAS X 4",
       "brand": "Raid",
       "category": "Almacén",
-      "image": "assets/products/fa6f1c5dc43274dd305a9547.jpg",
+      "image": "assets/products/fa6f1c5dc43274dd305a9547.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4394,7 +4394,7 @@
       "name": "CAFE BONAFIDE EN SAQUITO 1U",
       "brand": "Bonafide",
       "category": "Varios",
-      "image": "assets/products/b54e341072fb139d2d80843e.jpg",
+      "image": "assets/products/b54e341072fb139d2d80843e.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4426,7 +4426,7 @@
       "name": "100G PANCETA",
       "brand": "",
       "category": "Fiambrería",
-      "image": "assets/products/607b0fbf000084736fd4d5f8.jpg",
+      "image": "assets/products/607b0fbf000084736fd4d5f8.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4436,7 +4436,7 @@
       "name": "AGUA CRISTALINE",
       "brand": "Cristaline",
       "category": "Bebidas",
-      "image": "assets/products/b73b3b15fa0c8f4158464741.jpg",
+      "image": "assets/products/b73b3b15fa0c8f4158464741.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4446,7 +4446,7 @@
       "name": "COFLER RELLENAS CHOCO CREAM",
       "brand": "Cofler",
       "category": "Almacén",
-      "image": "assets/products/cofler-chococream.jpg",
+      "image": "assets/products/cofler-chococream.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -4457,7 +4457,7 @@
       "name": "TAPAS DE EMPANADA ORALI",
       "brand": "Orali",
       "category": "Varios",
-      "image": "assets/products/tapaorali.jpg",
+      "image": "assets/products/tapaorali.webp",
       "price": null,
       "stock": null,
       "credit": null,
@@ -4468,7 +4468,7 @@
       "name": "PEPAS VALENCIANOS 150G",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/e70d1b6a08c079a8f5bcfadb.jpg",
+      "image": "assets/products/e70d1b6a08c079a8f5bcfadb.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4478,7 +4478,7 @@
       "name": "SALIX PIZZA 100G",
       "brand": "",
       "category": "Almacén",
-      "image": "assets/products/ee6cb70fbfe8a3b8c90efc28.jpg",
+      "image": "assets/products/ee6cb70fbfe8a3b8c90efc28.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4488,7 +4488,7 @@
       "name": "MANAOS SODA",
       "brand": "Manaos",
       "category": "Bebidas",
-      "image": "assets/products/e4082e376704f07232c3fea2.jpg",
+      "image": "assets/products/e4082e376704f07232c3fea2.webp",
       "price": null,
       "stock": null,
       "credit": null
@@ -4498,7 +4498,7 @@
       "name": "PAN X 1KILO",
       "brand": "",
       "category": "Panadería",
-      "image": "assets/products/d8e0a1f24c98deb5b6063648.jpg",
+      "image": "assets/products/d8e0a1f24c98deb5b6063648.webp",
       "price": null,
       "stock": null,
       "credit": null

@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { handleRead, handleSave } from '../functions/api/catalog.js';
+import { handleUpload } from '../functions/api/upload.js';
 import { loadAdminCatalog, passwordAuthorization } from '../js/lib/admin-api.js';
 import { catalogRevision } from '../js/lib/catalog-revision.js';
 
@@ -202,4 +204,49 @@ test('Cloudflare rechaza cuerpos grandes antes de escribir en GitHub', async () 
   });
   assert.equal((await handleSave(request, env, github.fetchImpl)).status, 413);
   assert.equal(github.calls.length, 0);
+});
+
+test('Cloudflare sube imágenes WebP a GitHub con contraseña y sin repetirlas', async () => {
+  const webp = Buffer.from('UklGRh4AAABXRUJQVlA4TBEAAAAvAUAAAAdQjyLXo/+BiOh/AAA=', 'base64');
+  const hash = createHash('sha256').update(webp).digest('hex').slice(0, 12);
+  const calls = [];
+  let stored = false;
+  async function fetchImpl(url, options = {}) {
+    calls.push({ url, method: options.method || 'GET', body: options.body });
+    assert.equal(options.headers.Authorization, 'Bearer token-de-prueba');
+    if (options.method === 'PUT') {
+      stored = true;
+      return Response.json({ content: { sha: nextSha } }, { status: 201 });
+    }
+    return stored ? Response.json({ sha: nextSha }) : Response.json({ message: 'Not Found' }, { status: 404 });
+  }
+  const upload = (body, { name = 'yerba', password = 'clave-de-prueba', origin = 'https://tienda.example', type = 'image/webp' } = {}) =>
+    handleUpload(new Request(`https://tienda.example/api/upload?name=${name}`, {
+      method: 'PUT',
+      headers: { Origin: origin, Authorization: `Bearer ${password}`, 'Content-Type': type },
+      body
+    }), env, fetchImpl);
+
+  assert.equal((await upload(webp, { password: 'incorrecta' })).status, 401);
+  assert.equal((await upload(webp, { origin: 'https://otro-sitio.example' })).status, 403);
+  assert.equal((await upload(webp, { type: 'image/png' })).status, 415);
+  assert.equal((await upload(Buffer.from('no es una imagen'))).status, 415);
+  assert.equal((await upload(webp, { name: 'Yerba%20Mate' })).status, 400);
+  assert.equal((await upload(Buffer.alloc(1024 * 1024 + 1))).status, 413);
+  assert.equal((await handleUpload(new Request('https://tienda.example/api/upload?name=yerba'), {}, fetchImpl)).status, 503);
+  assert.equal(calls.length, 0);
+
+  const created = await upload(webp);
+  assert.equal(created.status, 201);
+  const path = `assets/products/yerba-${hash}.webp`;
+  assert.deepEqual(await created.json(), { path, mode: 'github' });
+  assert.equal(calls.length, 2);
+  assert.match(calls[0].url, new RegExp(`/contents/${path}\\?ref=main$`));
+  assert.equal(calls[1].method, 'PUT');
+  const written = JSON.parse(calls[1].body);
+  assert.equal(written.branch, 'main');
+  assert.deepEqual(Buffer.from(written.content, 'base64'), webp);
+
+  assert.equal((await upload(webp)).status, 200);
+  assert.equal(calls.filter((call) => call.method === 'PUT').length, 1);
 });

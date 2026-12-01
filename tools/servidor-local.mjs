@@ -1,9 +1,10 @@
 import { createServer } from 'node:http';
 import { createHash, randomBytes } from 'node:crypto';
-import { readFile, rename, unlink, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, rename, unlink, writeFile } from 'node:fs/promises';
 import { extname, join, relative, resolve, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { catalogFromSaveBody, validateCatalog } from '../js/lib/catalog.js';
+import { MAX_UPLOAD_BYTES, checkImageUpload, uploadedImageFile, uploadedImagePath } from '../js/lib/image-upload.js';
 
 const PROJECT_ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const MAX_BODY_BYTES = 4 * 1024 * 1024;
@@ -36,21 +37,25 @@ function send(response, status, body, type = 'application/json; charset=utf-8', 
   response.end(typeof body === 'string' || Buffer.isBuffer(body) ? body : JSON.stringify(body));
 }
 
-async function readBody(request) {
+async function readBuffer(request, limit, message) {
   const chunks = [];
   let length = 0;
   let tooLarge = false;
   for await (const chunk of request) {
     length += chunk.length;
-    if (length > MAX_BODY_BYTES) {
+    if (length > limit) {
       tooLarge = true;
       chunks.length = 0;
     } else if (!tooLarge) {
       chunks.push(chunk);
     }
   }
-  if (tooLarge) throw Object.assign(new Error('El catálogo es demasiado grande.'), { status: 413 });
-  return Buffer.concat(chunks).toString('utf8');
+  if (tooLarge) throw Object.assign(new Error(message), { status: 413 });
+  return Buffer.concat(chunks);
+}
+
+async function readBody(request) {
+  return (await readBuffer(request, MAX_BODY_BYTES, 'El catálogo es demasiado grande.')).toString('utf8');
 }
 
 export function createLocalServer({ root = PROJECT_ROOT, catalogPath = join(root, 'data', 'catalog.json') } = {}) {
@@ -102,6 +107,47 @@ export function createLocalServer({ root = PROJECT_ROOT, catalogPath = join(root
     return send(response, 200, { catalog: result.catalog, mode: 'local' }, undefined, { ETag: result.revision, 'X-Catalog-Mode': 'local' });
   }
 
+  async function saveImage(request, response, slug) {
+    if (request.headers.origin !== `http://${request.headers.host}`) {
+      return send(response, 403, { error: 'Origen no permitido.' });
+    }
+    if ((request.headers['content-type'] || '').split(';')[0].trim().toLowerCase() !== 'image/webp') {
+      return send(response, 415, { error: 'La imagen debe enviarse como WebP.' });
+    }
+    if (Number(request.headers['content-length']) > MAX_UPLOAD_BYTES) {
+      request.resume();
+      return send(response, 413, { error: 'La imagen pesa más de 1 MB.' });
+    }
+    let bytes;
+    try {
+      bytes = await readBuffer(request, MAX_UPLOAD_BYTES, 'La imagen pesa más de 1 MB.');
+      checkImageUpload(slug, bytes);
+    } catch (error) {
+      return send(response, error.status || 400, { error: error.message });
+    }
+    const file = uploadedImageFile(slug, createHash('sha256').update(bytes).digest('hex'));
+    const target = join(base, 'assets', 'products', file);
+    const existing = await readFile(target).catch((error) => {
+      if (error.code === 'ENOENT') return null;
+      throw error;
+    });
+    if (existing && !existing.equals(bytes)) {
+      return send(response, 409, { error: 'Ya existe otra imagen con ese nombre. Probá de nuevo.' });
+    }
+    if (!existing) {
+      await mkdir(join(base, 'assets', 'products'), { recursive: true });
+      const temporaryPath = `${target}.${randomBytes(8).toString('hex')}.tmp`;
+      await writeFile(temporaryPath, bytes, { flag: 'wx' });
+      try {
+        await rename(temporaryPath, target);
+      } catch (error) {
+        await unlink(temporaryPath).catch((cleanupError) => console.error('No se pudo quitar el archivo temporal.', cleanupError));
+        throw error;
+      }
+    }
+    return send(response, existing ? 200 : 201, { path: uploadedImagePath(file), mode: 'local' });
+  }
+
   async function serveStatic(request, response, pathname) {
     if (pathname === '/admin') {
       response.writeHead(308, { Location: '/admin/' });
@@ -134,7 +180,12 @@ export function createLocalServer({ root = PROJECT_ROOT, catalogPath = join(root
       if (!/^(?:localhost|127\.0\.0\.1)(?::\d{1,5})?$/i.test(request.headers.host || '')) {
         return send(response, 403, { error: 'Host no permitido.' });
       }
-      const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
+      const requestUrl = new URL(request.url, 'http://localhost');
+      const pathname = decodeURIComponent(requestUrl.pathname);
+      if (pathname === '/api/upload') {
+        if (request.method === 'PUT') return await saveImage(request, response, requestUrl.searchParams.get('name'));
+        return send(response, 405, { error: 'Método no permitido.' });
+      }
       if (pathname === '/api/catalog') {
         if (request.method === 'GET') {
           const contents = await readFile(catalogPath);

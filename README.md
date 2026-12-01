@@ -32,7 +32,7 @@ Los cambios se guardan como **borrador en este navegador** hasta presionar **Gua
 
 El panel importa y exporta CSV y JSON con vista previa. El CSV combina por ID o coincidencia exacta y no elimina los productos ausentes; podés elegir cuáles desactivar. El JSON debe ser un `catalog.json` de esta tienda: puede combinarse o reemplazar el catálogo tras una confirmación. Exportá **JSON** para un respaldo completo: el CSV contiene los campos editables y no incluye datos heredados de stock. La tienda no controla existencias; los valores anteriores se conservan en el JSON sin afectar el carrito. El respaldo JSON y las rutas de imágenes del inventario original tienen otro formato; para importar esa copia utilizá el procedimiento de la sección final.
 
-Para las fotos, usá rutas existentes en `assets/products/` o URLs HTTPS sin claves ni tokens; el panel **no sube archivos de imagen**. Cambiar una imagen o galería revoca su autorización hasta que la confirmes de nuevo. Los créditos de la imagen principal se editan en **Créditos**; incluí en modificaciones los autores, licencias y enlaces de todas las fotos adicionales cuando corresponda. Las fotografías anteriores sin confirmación explícita siguen visibles como antes y requieren revisión.
+Para las fotos hay dos caminos, y ambos siguen disponibles: **Subir imagen…** abre el explorador de archivos de Windows, convierte la foto a WebP (hasta 800 px) y la sube al sitio, o podés escribir una ruta existente en `assets/products/` o una URL HTTPS sin claves ni tokens. La subida funciona con el servidor local (guarda el archivo en `assets\products`) y con Cloudflare Pages (lo guarda en GitHub y pide la contraseña del admin); en modo de exportación está deshabilitada. Cada archivo se llama `nombre-del-producto-<huella>.webp`, así que una subida nunca reemplaza otra foto, y pesa como máximo 1 MB. Cambiar una imagen o galería revoca su autorización hasta que la confirmes de nuevo. Los créditos de la imagen principal se editan en **Créditos**; incluí en modificaciones los autores, licencias y enlaces de todas las fotos adicionales cuando corresponda. Las fotografías anteriores sin confirmación explícita siguen visibles como antes y requieren revisión.
 
 El carrito permite consultar hasta 500 unidades por producto, sin afirmar disponibilidad. El subtotal solo se muestra como estimado; si faltan precios, se identifica como parcial o “a confirmar”. El carrito se guarda en el navegador de cada visitante, no en el inventario.
 
@@ -49,7 +49,7 @@ Configurá en Cloudflare Pages → **Settings → Variables and secrets**, para 
 | `GITHUB_REPO` | Repositorio en formato `propietario/repositorio`. |
 | `GITHUB_BRANCH` | Rama que publica Pages; opcional, por defecto `main`. |
 
-No escribas contraseñas ni tokens en el repositorio ni los copies a entornos de vista previa. Volvé a desplegar después de cambiar las variables. Al guardar, la función verifica la contraseña y la versión del archivo antes de hacer el commit; el token permanece en el servidor. Configurá Cloudflare Access u otra protección apropiada para **`/admin/*` y `/api/*`**, y aplicá límites de intentos: la contraseña de guardado por sí sola no protege la página ni limita ataques.
+No escribas contraseñas ni tokens en el repositorio ni los copies a entornos de vista previa. Volvé a desplegar después de cambiar las variables. Al guardar, la función verifica la contraseña y la versión del archivo antes de hacer el commit; el token permanece en el servidor. La función `functions\api\upload.js` usa las mismas variables para guardar en `assets/products/` las fotos que se suben desde el panel. Configurá Cloudflare Access u otra protección apropiada para **`/admin/*` y `/api/*`**, y aplicá límites de intentos: la contraseña de guardado por sí sola no protege la página ni limita ataques.
 
 En un hosting estático sin la función (por ejemplo, GitHub Pages), el panel carga el catálogo en **modo de exportación** y explica que no puede guardar. Descargá el JSON y reemplazá `data\catalog.json` por el procedimiento de publicación correspondiente. El servidor local incluido solo acepta guardados del mismo origen y escucha en `127.0.0.1`; no lo expongas a Internet.
 
@@ -58,6 +58,17 @@ En un hosting estático sin la función (por ejemplo, GitHub Pages), el panel ca
 Se copiaron las 410 referencias a fotografías del inventario (algunas comparten archivo). Los productos sin fotografía usan un marcador. Cada foto con atribución conserva autor, enlaces, licencia y modificaciones, visibles en `creditos.html`; también se conserva `data\atribuciones-imagenes.txt`. Las fotos marcadas como ilustrativas pueden no representar la presentación exacta.
 
 Algunas imágenes aportadas al inventario no tienen autor o licencia declarados. **Antes de publicar**, verificá los derechos de uso de esas fotos y de los diseños de envases. Las fotos con licencias Creative Commons deben conservar sus atribuciones y condiciones; algunas son CC BY-SA. El catálogo incluye información de Open Food Facts bajo [ODbL](https://opendatacommons.org/licenses/odbl/1.0/).
+
+## Optimizar las imágenes
+
+Todas las fotos de `assets\products` están en WebP (máximo 800 px) y solo quedan las que usa el catálogo. Si copiás fotos a mano en esa carpeta, o reimportás el respaldo, ejecutá con Python y Pillow (`pip install pillow`):
+
+```powershell
+python tools\optimizar-imagenes.py          # informa rutas faltantes y archivos sin uso
+python tools\optimizar-imagenes.py --apply  # borra lo que no se usa, convierte a WebP y actualiza data\catalog.json
+```
+
+Al convertir, las fotos con atribución agregan en sus créditos que fueron optimizadas. Guardá antes una copia (por ejemplo, un commit): el borrado no se puede deshacer desde la herramienta.
 
 ## Volver a importar el respaldo incluido
 

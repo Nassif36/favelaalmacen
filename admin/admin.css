@@ -190,6 +190,7 @@ table.products { min-width: 1540px; }
 .banner-error .btn { margin: 6px 0 0 8px; }
 .file-btn:has(input:disabled) { opacity: .5; cursor: not-allowed; }
 .file-btn input:disabled { cursor: not-allowed; }
+.upload-btn { margin: 4px 8px; min-height: 30px; padding: 0 10px; font-size: 0.78rem; }
 .form-grid select { width: 100%; }
 .credit-editor { margin-top: 12px; color: var(--muted); font-size: .85rem; }
 .credit-editor summary { color: var(--navy-2); font-weight: 600; cursor: pointer; }

@@ -66,12 +66,13 @@
         <label>Marca<input name="brand" maxlength="120" autocomplete="off"></label>
         <label>Categoría<input name="category" required list="category-list" autocomplete="off"></label>
         <label>Precio por unidad (ARS)<input name="price" inputmode="decimal" placeholder="A consultar" autocomplete="off"></label>
-        <label>Imagen (opcional)<input name="image" placeholder="assets/products/foto.jpg o URL HTTPS" autocomplete="off"></label>
+        <label>Imagen (opcional)<input name="image" placeholder="assets/products/foto.webp o URL HTTPS" autocomplete="off"></label>
         <label class="check"><input type="checkbox" name="active" checked> Activo</label>
       </div>
       <p class="form-error" data-add-error hidden></p>
       <div class="form-actions">
         <button class="btn btn-primary" type="submit">Agregar</button>
+        <label class="btn file-btn">Subir imagen…<input type="file" accept="image/*" data-upload-new disabled></label>
         <button class="btn btn-quiet" type="button" data-toggle-add>Cancelar</button>
       </div>
     </form>
@@ -122,7 +123,7 @@
         <li>Hacé clic en <strong>Guardar</strong>. En el sitio publicado se pide la contraseña del admin, se guarda <code>data/catalog.json</code> en GitHub y Cloudflare Pages publica la nueva versión en uno o dos minutos. En el servidor local (<code>npm run serve</code>) el archivo se guarda al instante.</li>
         <li><strong>Exportar catalog.json</strong> queda como copia de respaldo o para reemplazar el archivo a mano.</li>
       </ol>
-      <p>Las fotos propias se agregan en <code>assets/products/</code>; también podés usar URLs HTTPS autorizadas. El panel no sube imágenes. Las galerías se editan con una ruta o URL por línea. Los cambios quedan como borrador en este navegador hasta que hacés clic en Guardar. Protegé <code>/admin/*</code> y <code>/api/*</code> con control de acceso.</p>
+      <p>Las fotos propias se pueden agregar de dos maneras: con <strong>Subir imagen…</strong> (abre el explorador de archivos de tu computadora; la foto se convierte a WebP y se sube al sitio) o copiando el archivo en <code>assets/products/</code> y escribiendo su ruta; también podés usar URLs HTTPS autorizadas. Subir imágenes requiere el servidor local o Cloudflare Pages con la API configurada; en el sitio publicado se pide la contraseña del admin. Las galerías se editan con una ruta o URL por línea. Los cambios quedan como borrador en este navegador hasta que hacés clic en Guardar. Protegé <code>/admin/*</code> y <code>/api/*</code> con control de acceso.</p>
     </details>
   </main>
 

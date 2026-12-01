@@ -7,6 +7,8 @@ import {
 import { readAdminDraft } from '../js/lib/admin-draft.js';
 import { loadAdminCatalog, passwordAuthorization } from '../js/lib/admin-api.js';
 import { catalogRevision } from '../js/lib/catalog-revision.js';
+import { imageFileToWebp } from '../js/lib/image-convert.js';
+import { uploadSlug } from '../js/lib/image-upload.js';
 import { exportProductsCsv, prepareCsvImport, prepareJsonImport } from '../js/lib/importer.js';
 
 const DRAFT_KEY = 'favela-almacen.admin.draft.v1';
@@ -15,6 +17,7 @@ const LEGACY_DRAFT_KEY = 'el-hornero.admin.draft.v1';
 const LEGACY_PENDING_KEY = 'el-hornero.admin.publishing.v1';
 const PUBLISHED_URL = '../data/catalog.json';
 const SAVE_URL = '../api/catalog';
+const UPLOAD_URL = '../api/upload';
 // Si después de este tiempo el sitio no muestra lo guardado, se avisa que revisen el deploy.
 const PUBLISH_TIMEOUT_MS = 15 * 60 * 1000;
 
@@ -53,6 +56,10 @@ const state = {
   pendingImport: null,
   problems: new Map(),
 };
+
+const UPLOAD_HINT = 'Elegí una imagen de tu computadora; se convierte a WebP y se sube al sitio.';
+const UPLOAD_UNAVAILABLE = 'Subir imágenes requiere el servidor local (npm run serve) o Cloudflare Pages con la API configurada.';
+const uploadAvailable = () => state.mode !== 'export';
 
 const els = {
   banner: $('[data-banner]'),
@@ -309,6 +316,7 @@ function rowHtml(p) {
       <td class="col-price"><input type="text" inputmode="decimal" maxlength="100" data-field="price" value="${escapeHtml(state.prices.get(p.id) || '')}" placeholder="A consultar" aria-label="Precio de ${escapeHtml(p.name)}"></td>
       <td class="col-img">
         <input type="text" data-field="image" value="${escapeHtml(p.image || '')}" placeholder="Sin imagen" aria-label="Imagen principal">
+        <label class="btn file-btn upload-btn" title="${uploadAvailable() ? UPLOAD_HINT : UPLOAD_UNAVAILABLE}">Subir imagen…<input type="file" accept="image/*" data-upload ${uploadAvailable() ? '' : 'disabled'} aria-label="Subir imagen de ${escapeHtml(p.name)}"></label>
         <label class="image-rights"><input type="checkbox" data-field="imageRightsApproved" ${p.imageRightsApproved === true ? 'checked' : ''} ${p.image || p.imageGallery?.length ? '' : 'disabled'}> Tengo autorización para usar las fotos</label>
         ${p.imageRightsApproved === undefined && (p.image || p.imageGallery?.length) ? '<small class="image-rights-note">Foto existente visible; autorización sin confirmar.</small>' : ''}
         <details class="gallery-editor"><summary>Galería (${p.imageGallery?.length || 0})</summary>
@@ -386,12 +394,19 @@ function refreshRow(id) {
   });
 }
 
+function renderUploadControl() {
+  const input = $('[data-upload-new]');
+  input.disabled = !uploadAvailable();
+  input.closest('.file-btn').title = uploadAvailable() ? UPLOAD_HINT : UPLOAD_UNAVAILABLE;
+}
+
 function refreshAll() {
   recomputeProblems();
   renderBanner();
   renderSummary();
   renderCategoryOptions();
   renderTable();
+  renderUploadControl();
 }
 
 let toastTimer;
@@ -547,6 +562,83 @@ function addProduct(form) {
   renderTable();
   toast(`Se agregó "${name}".`);
   form.elements.name.focus();
+}
+
+/* ---------- Subida de imágenes ---------- */
+
+async function uploadProductImage(file, label) {
+  const blob = await imageFileToWebp(file);
+  let password = '';
+  if (state.mode === 'github') {
+    password = await askPassword('Ingresá la contraseña para subir la imagen al sitio.');
+    if (!password) return null;
+  }
+  const url = `${UPLOAD_URL}?name=${encodeURIComponent(uploadSlug(label))}`;
+  for (;;) {
+    const res = await fetch(url, {
+      method: 'PUT',
+      cache: 'no-store',
+      headers: {
+        'Content-Type': 'image/webp',
+        ...(password ? { Authorization: passwordAuthorization(password) } : {}),
+      },
+      body: blob,
+    });
+    const isJson = /^application\/(?:[\w.+-]*\+)?json\b/i.test(res.headers.get('content-type') || '');
+    const data = isJson ? await res.json() : {};
+    if (res.status === 401) {
+      password = await askPassword('Contraseña incorrecta. Probá de nuevo.');
+      if (!password) return null;
+      continue;
+    }
+    if (res.status === 404 || res.status === 405) throw new Error(UPLOAD_UNAVAILABLE);
+    if (!res.ok) throw new Error(data.error || `No se pudo subir la imagen (error ${res.status}).`);
+    if (typeof data.path !== 'string' || !data.path.startsWith('assets/products/') || !isSafeImagePath(data.path)) {
+      throw new Error('El servidor devolvió una ruta de imagen inesperada.');
+    }
+    return data.path;
+  }
+}
+
+async function chooseAndUpload(input, productName, apply) {
+  const file = input.files[0];
+  input.value = '';
+  if (!file || state.saving) return;
+  const button = input.closest('.file-btn');
+  input.disabled = true;
+  button.setAttribute('aria-busy', 'true');
+  toast('Convirtiendo y subiendo la imagen…', 30000);
+  try {
+    const path = await uploadProductImage(file, productName);
+    if (path) apply(path);
+    else toast('Subida cancelada.');
+  } catch (error) {
+    console.error('No se pudo subir la imagen.', error);
+    toast(error.message || 'No se pudo subir la imagen.', 8000);
+  } finally {
+    input.disabled = false;
+    button.removeAttribute('aria-busy');
+  }
+}
+
+function uploadForProduct(input) {
+  const id = input.closest('tr[data-id]').dataset.id;
+  const product = state.products.find((entry) => entry.id === id);
+  if (!product) return;
+  return chooseAndUpload(input, product.name, (path) => {
+    // La fila pudo redibujarse durante la subida; se aplica al producto por su ID.
+    const field = document.createElement('input');
+    field.value = path;
+    updateField(id, 'image', field);
+    toast(`Imagen subida (${path}). Confirmá la autorización y presioná Guardar.`, 8000);
+  });
+}
+
+function uploadForNewProduct(input) {
+  return chooseAndUpload(input, els.addForm.elements.name.value, (path) => {
+    els.addForm.elements.image.value = path;
+    toast(`Imagen subida (${path}).`, 5000);
+  });
 }
 
 /* ---------- Importación CSV y JSON ---------- */
@@ -848,6 +940,7 @@ function bindEvents() {
     const tr = e.target.closest('tr[data-id]');
     if (field && tr) updateField(tr.dataset.id, field, e.target);
     else if (credit && tr) updateCredit(tr.dataset.id, credit, e.target);
+    else if (tr && e.target.matches('[data-upload]')) uploadForProduct(e.target);
   });
   els.rows.addEventListener('keydown', (e) => {
     if (e.key === 'Enter' && e.target.matches('input[type="text"]')) e.target.blur();
@@ -863,6 +956,7 @@ function bindEvents() {
 
   $$('[data-toggle-add]').forEach((b) => b.addEventListener('click', () => toggleAddForm()));
   els.addForm.addEventListener('submit', (e) => { e.preventDefault(); addProduct(els.addForm); });
+  $('[data-upload-new]').addEventListener('change', (e) => uploadForNewProduct(e.target));
 
   for (const [input, type] of [[els.csvInput, 'csv'], [els.jsonInput, 'json']]) {
     input.addEventListener('change', async () => {

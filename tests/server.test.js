@@ -1,10 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtemp, mkdir, readFile, rmdir, unlink, writeFile } from 'node:fs/promises';
+import { mkdtemp, mkdir, readFile, readdir, rm, rmdir, unlink, writeFile } from 'node:fs/promises';
 import { get as httpGet } from 'node:http';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createLocalServer } from '../tools/servidor-local.mjs';
+
+const WEBP = Buffer.from('UklGRh4AAABXRUJQVlA4TBEAAAAvAUAAAAdQjyLXo/+BiOh/AAA=', 'base64');
+const ANIMATED_WEBP = Buffer.concat([
+  Buffer.from('RIFF'), Buffer.from([22, 0, 0, 0]), Buffer.from('WEBPVP8X'), Buffer.from([10, 0, 0, 0, 0x02]), Buffer.alloc(9)
+]);
 
 test('el servidor local valida, protege y versiona los guardados del catálogo', async (t) => {
   const root = await mkdtemp(join(tmpdir(), 'favela-almacen-test-'));
@@ -81,4 +86,40 @@ test('el servidor local valida, protege y versiona los guardados del catálogo',
   });
   assert.equal(invalid.status, 400);
   assert.equal(JSON.parse(await readFile(path, 'utf8')).products[0].price, 1250.5);
+});
+
+test('el servidor local guarda las imágenes subidas como WebP sin pisar otras fotos', async (t) => {
+  const root = await mkdtemp(join(tmpdir(), 'favela-almacen-test-'));
+  const server = createLocalServer({ root });
+  await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
+  t.after(async () => {
+    await new Promise((resolve, reject) => server.close((error) => error ? reject(error) : resolve()));
+    await rm(root, { recursive: true, force: true });
+  });
+  const base = `http://127.0.0.1:${server.address().port}`;
+  const upload = (name, body, headers = {}) => fetch(`${base}/api/upload?name=${name}`, {
+    method: 'PUT',
+    headers: { Origin: base, 'Content-Type': 'image/webp', ...headers },
+    body
+  });
+
+  const created = await upload('yerba-mate', WEBP);
+  assert.equal(created.status, 201);
+  const { path } = await created.json();
+  assert.match(path, /^assets\/products\/yerba-mate-[a-f0-9]{12}\.webp$/);
+  assert.deepEqual(await readFile(join(root, path)), WEBP);
+  const served = await fetch(`${base}/${path}`);
+  assert.equal(served.status, 200);
+  assert.equal(served.headers.get('content-type'), 'image/webp');
+
+  assert.equal((await upload('yerba-mate', WEBP)).status, 200);
+  assert.equal((await upload('../fuera', WEBP)).status, 400);
+  assert.equal((await upload('Yerba%20Mate', WEBP)).status, 400);
+  assert.equal((await upload('yerba', Buffer.from('<svg xmlns="http://www.w3.org/2000/svg"/>'))).status, 415);
+  assert.equal((await upload('yerba', ANIMATED_WEBP)).status, 415);
+  assert.equal((await upload('yerba', WEBP, { 'Content-Type': 'image/png' })).status, 415);
+  assert.equal((await upload('yerba', WEBP, { Origin: 'https://otro-sitio.example' })).status, 403);
+  assert.equal((await upload('yerba', Buffer.alloc(1024 * 1024 + 1))).status, 413);
+  assert.equal((await fetch(`${base}/api/upload?name=yerba`)).status, 405);
+  assert.equal((await readdir(join(root, 'assets', 'products'))).length, 1);
 });

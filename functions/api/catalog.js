@@ -5,7 +5,7 @@ const FILE_PATH = 'data/catalog.json';
 const MAX_BODY_BYTES = 4 * 1024 * 1024;
 const SHA = /^[a-f0-9]{40}$/i;
 
-function json(status, body, headers = {}) {
+export function json(status, body, headers = {}) {
   return new Response(JSON.stringify(body), {
     status,
     headers: {
@@ -17,7 +17,7 @@ function json(status, body, headers = {}) {
   });
 }
 
-function configuration(env) {
+export function configuration(env) {
   if (!env?.ADMIN_PASSWORD || !env?.GITHUB_TOKEN || !/^[a-zA-Z0-9_.-]+\/[a-zA-Z0-9_.-]+$/.test(env.GITHUB_REPO || '')) {
     throw new Error('Configurá ADMIN_PASSWORD, GITHUB_TOKEN y GITHUB_REPO en Cloudflare Pages.');
   }
@@ -32,7 +32,7 @@ function configuration(env) {
   return { branch, base: `https://api.github.com/repos/${env.GITHUB_REPO}` };
 }
 
-async function sameSecret(left, right) {
+export async function sameSecret(left, right) {
   const encoder = new TextEncoder();
   const [a, b] = await Promise.all([
     crypto.subtle.digest('SHA-256', encoder.encode(left)),
@@ -45,7 +45,7 @@ async function sameSecret(left, right) {
   return difference === 0;
 }
 
-function readPassword(authorization) {
+export function readPassword(authorization) {
   if (authorization.length > 4096) return '';
   if (authorization.startsWith('Bearer ')) return authorization.slice(7);
   if (!authorization.startsWith('Basic ')) return '';
