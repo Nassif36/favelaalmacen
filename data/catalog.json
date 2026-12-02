@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Listas de precios manuscritas de Favela Almacén del 01/12/2026",
   "sourceExportedAt": "2026-12-01T15:38:23.696Z",
-  "updatedAt": "2026-12-01T18:30:00.000Z",
+  "updatedAt": "2026-12-01T22:20:00.000Z",
   "categories": [
     "Frutas y verduras",
     "Lácteos",
@@ -12,7 +12,15 @@
     "Bebidas alcohólicas",
     "Vinos y espumantes",
     "Balanceados y hielo",
-    "Fiambres"
+    "Fiambres",
+    "Papel y limpieza",
+    "Higiene personal",
+    "Almac?n",
+    "Pastas secas",
+    "Conservas",
+    "Limpieza",
+    "Bebidas",
+    "Bebidas alcoh?licas"
   ],
   "products": [
     {
@@ -513,12 +521,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -901,48 +909,80 @@
       "name": "Salchichas Unión Ganadera",
       "brand": "",
       "category": "Carnes y congelados",
-      "image": null,
+      "image": "assets/products/salchichas-union-ganadera.webp",
       "price": 2800,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/salchichas-fiesta-union-ganadera-6-uni/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/843846/7798260740134_E02.jpg?v=639110802459230000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "salchichas-vienisima-x-6",
       "name": "Salchichas Vienísima x 6",
       "brand": "",
       "category": "Carnes y congelados",
-      "image": null,
+      "image": "assets/products/salchichas-vienisima-x-6.webp",
       "price": 2600,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Jumbo",
+        "productUrl": "https://www.jumbo.com.ar/salchichas-vienissima-x-6-230-gr/p",
+        "imageUrl": "https://jumboargentinaio.vtexassets.com/arquivos/ids/808919/Salchichas-Vienissima-X230g-1-999727.jpg?v=638428308394130000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "salamin-x-100-g",
       "name": "Salamín x 100 g",
       "brand": "",
       "category": "Carnes y congelados",
-      "image": null,
+      "image": "assets/products/generic-salamin-x-100-g.webp",
       "price": 3000,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "carbon",
       "name": "Carbón",
       "brand": "",
       "category": "Carnes y congelados",
-      "image": null,
+      "image": "assets/products/generic-carbon.webp",
       "price": 5500,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "milanesa-de-soja",
@@ -973,12 +1013,20 @@
       "name": "Provoleta x 2",
       "brand": "",
       "category": "Carnes y congelados",
-      "image": null,
+      "image": "assets/products/generic-provoleta-x-2.webp",
       "price": 7500,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "bidon-de-agua-10-l",
@@ -1009,24 +1057,40 @@
       "name": "Prepizza",
       "brand": "",
       "category": "Carnes y congelados",
-      "image": null,
+      "image": "assets/products/generic-prepizza.webp",
       "price": 2800,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "2-prepizzas",
       "name": "2 prepizzas",
       "brand": "",
       "category": "Carnes y congelados",
-      "image": null,
+      "image": "assets/products/generic-2-prepizzas.webp",
       "price": 5000,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "brahma-botella",
@@ -1362,7 +1426,7 @@
       "brand": "",
       "category": "Bebidas alcohólicas",
       "image": "assets/products/1867765a53774d1f38d3d33c.webp",
-      "price": 2800,
+      "price": 10000,
       "stock": null,
       "active": true,
       "credit": null,
@@ -1475,7 +1539,7 @@
         "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/794077/7793147570606_01.jpg?v=639046441450000000",
         "license": "",
         "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
         "illustrative": false
       },
       "imageRightsApproved": true
@@ -1555,7 +1619,7 @@
         "imageUrl": "https://acdn-us.mitiendanube.com/stores/004/830/077/products/159880-800-auto-aad3a2ba022983544117244221691643-1024-1024.png",
         "license": "",
         "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
         "illustrative": false
       },
       "imageRightsApproved": true
@@ -1635,7 +1699,7 @@
         "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/822202/7790093521782_01.jpg?v=639083181722970000",
         "license": "",
         "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
         "illustrative": false
       },
       "imageRightsApproved": true
@@ -1695,7 +1759,7 @@
         "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/300055/7791843008294_01.jpg?v=638852699252100000",
         "license": "",
         "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
         "illustrative": false
       },
       "imageRightsApproved": true
@@ -1947,7 +2011,7 @@
         "imageUrl": "https://img.superonline.ar/p/7798104769130/178adee83e7d-1000.webp",
         "license": "",
         "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
         "illustrative": false
       },
       "imageRightsApproved": true
@@ -1987,7 +2051,7 @@
         "imageUrl": "https://borrachines.com.ar/wp-content/uploads/Bravio-Blanco-Dulce-Natural-750ml-MERCADO-LIBRE.jpg",
         "license": "",
         "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
         "illustrative": false
       },
       "imageRightsApproved": true
@@ -2039,7 +2103,7 @@
         "imageUrl": "https://super-uno.com.ar/wp-content/uploads/2026/08/7791690709092.webp",
         "license": "",
         "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
         "illustrative": false
       },
       "imageRightsApproved": true
@@ -2131,7 +2195,7 @@
         "imageUrl": "https://arcordiezb2c.vtexassets.com/arquivos/ids/157635/FERNET-VITTONE-SPECIALE-1-3879.jpg?v=637432181996130000",
         "license": "",
         "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
         "illustrative": false
       },
       "imageRightsApproved": true
@@ -2221,47 +2285,79 @@
       "name": "Balanceado para perro x 1 kg",
       "brand": "",
       "category": "Balanceados y hielo",
-      "image": null,
+      "image": "assets/products/generic-balanceado-para-perro-x-1-kg.webp",
       "price": 2800,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "balanceado-para-gato-x-500-g",
       "name": "Balanceado para gato x 500 g",
       "brand": "",
       "category": "Balanceados y hielo",
-      "image": null,
+      "image": "assets/products/generic-balanceado-para-gato-x-500-g.webp",
       "price": 2000,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "piedrita-sanitaria-x-2-kg",
       "name": "Piedrita sanitaria x 2 kg",
       "brand": "",
       "category": "Balanceados y hielo",
-      "image": null,
+      "image": "assets/products/generic-piedrita-sanitaria-x-2-kg.webp",
       "price": 2500,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true
     },
     {
       "id": "hielo-x-1-kg",
       "name": "Hielo x 1 kg",
       "brand": "",
       "category": "Balanceados y hielo",
-      "image": "assets/products/hielo.webp",
+      "image": "assets/products/generic-hielo-x-1-kg.webp",
       "price": 3000,
       "stock": null,
       "active": true,
-      "credit": null,
+      "credit": {
+        "author": "Favela Almac?n",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen gen?rica creada para el cat?logo",
+        "licenseUrl": "",
+        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
       "imageRightsApproved": true
     },
     {
@@ -2274,12 +2370,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2295,12 +2391,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2316,12 +2412,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2337,12 +2433,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2358,12 +2454,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2379,12 +2475,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2400,12 +2496,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2421,12 +2517,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2442,12 +2538,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2463,12 +2559,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2484,12 +2580,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2505,12 +2601,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2526,12 +2622,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2547,12 +2643,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2568,12 +2664,12 @@
       "stock": null,
       "active": true,
       "credit": {
-        "author": "Favela Almac?n",
+        "author": "Favela Almacén",
         "productUrl": "",
         "imageUrl": "",
-        "license": "Imagen gen?rica creada para el cat?logo",
+        "license": "Imagen genérica creada para el catálogo",
         "licenseUrl": "",
-        "changes": "Imagen gen?rica sin marcas ni envases comerciales, creada para este producto.",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
         "illustrative": true
       },
       "imageRightsApproved": true,
@@ -2589,6 +2685,780 @@
       "stock": null,
       "active": true,
       "credit": {
+        "author": "Favela Almacén",
+        "productUrl": "",
+        "imageUrl": "",
+        "license": "Imagen genérica creada para el catálogo",
+        "licenseUrl": "",
+        "changes": "Imagen genérica sin marcas ni envases comerciales, creada para este producto.",
+        "illustrative": true
+      },
+      "imageRightsApproved": true,
+      "unit": "100 g"
+    },
+    {
+      "id": "elite-toallas-de-cocina",
+      "name": "Toallas de cocina",
+      "brand": "Elite",
+      "category": "Papel y limpieza",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false
+    },
+    {
+      "id": "calipso-protectores-diarios-x-20",
+      "name": "Protectores diarios x 20",
+      "brand": "Calipso",
+      "category": "Higiene personal",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "20 unidades"
+    },
+    {
+      "id": "donella-toallitas-anat-micas-sin-alas-x-20",
+      "name": "Toallitas anatómicas sin alas x 20",
+      "brand": "Donella",
+      "category": "Higiene personal",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "20 unidades"
+    },
+    {
+      "id": "morixe-harina-de-trigo-000-x-1-kg",
+      "name": "Harina de trigo 000 x 1 kg",
+      "brand": "Morixe",
+      "category": "Almac?n",
+      "image": "assets/products/morixe-harina-de-trigo-000-x-1-kg.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/harina-de-trigo-morixe-000-1-kg/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/892382/7790199000013_02.jpg?v=639172391650470000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "1 kg"
+    },
+    {
+      "id": "pureza-harina-leudante-ultrarefinada-x-1-kg",
+      "name": "Harina leudante ultrarefinada x 1 kg",
+      "brand": "Pureza",
+      "category": "Almac?n",
+      "image": "assets/products/pureza-harina-leudante-ultrarefinada-x-1-kg.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/harina-leudante-pureza-con-vitamina-d-1-kg-694963/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/883251/7792180140708_E02.jpg?v=639156620881030000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "1 kg"
+    },
+    {
+      "id": "pureza-harina-0000-x-1-kg",
+      "name": "Harina 0000 x 1 kg",
+      "brand": "Pureza",
+      "category": "Almac?n",
+      "image": "assets/products/pureza-harina-0000-x-1-kg.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/harina-de-trigo-pureza-0000-1-kg-551284/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/892396/7792180004871_02.jpg?v=639172398354670000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "1 kg"
+    },
+    {
+      "id": "lucchetti-fideos-tirabuz-n-n-28-x-500-g",
+      "name": "Fideos tirabuzón N°28 x 500 g",
+      "brand": "Lucchetti",
+      "category": "Pastas secas",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "500 g"
+    },
+    {
+      "id": "lucchetti-fideos-mostachol-x-500-g",
+      "name": "Fideos mostachol x 500 g",
+      "brand": "Lucchetti",
+      "category": "Pastas secas",
+      "image": "assets/products/lucchetti-fideos-mostachol-x-500-g.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/fideos-mostacholes-n52-lucchetti-rayado-500-g-726309/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/889145/7790070336149_01.jpg?v=639166227308400000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "500 g"
+    },
+    {
+      "id": "lucchetti-fideos-tallarines-x-500-g",
+      "name": "Fideos tallarines x 500 g",
+      "brand": "Lucchetti",
+      "category": "Pastas secas",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "500 g"
+    },
+    {
+      "id": "matarazzo-fideos-tirabuz-n-n-28-x-500-g",
+      "name": "Fideos tirabuzón N°28 x 500 g",
+      "brand": "Matarazzo",
+      "category": "Pastas secas",
+      "image": "assets/products/matarazzo-fideos-tirabuz-n-n-28-x-500-g.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/fideos-tirabuzones-n28-matarazzo-500-g-729402/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/914003/7790070336293_01.jpg?v=639222227340030000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "500 g"
+    },
+    {
+      "id": "matarazzo-fideos-tallarines-n-52-x-500-g",
+      "name": "Fideos tallarines N°52 x 500 g",
+      "brand": "Matarazzo",
+      "category": "Pastas secas",
+      "image": "assets/products/matarazzo-fideos-tallarines-n-52-x-500-g.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/fideos-tallarines-matarazzo-500-grs-729400/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/990337/7790070336316_01.jpg?v=639306022919700000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "500 g"
+    },
+    {
+      "id": "matarazzo-s-mola-x-1-kg",
+      "name": "Sémola x 1 kg",
+      "brand": "Matarazzo",
+      "category": "Almac?n",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "1 kg"
+    },
+    {
+      "id": "ca-uelas-ma-z-pisado-blanco-x-400-g",
+      "name": "Maíz pisado blanco x 400 g",
+      "brand": "Ca?uelas",
+      "category": "Almac?n",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "400 g"
+    },
+    {
+      "id": "gallo-oro-arroz-x-1-kg",
+      "name": "Arroz x 1 kg",
+      "brand": "Gallo Oro",
+      "category": "Almac?n",
+      "image": "assets/products/gallo-oro-arroz-x-1-kg.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/arroz-parboil-gallo-oro-en-bolsa-1-kg-718787/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/914063/7790070431417_01.jpg?v=639222245608070000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "1 kg"
+    },
+    {
+      "id": "baggio-pur-de-tomate",
+      "name": "Puré de tomate",
+      "brand": "Baggio",
+      "category": "Conservas",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "Tetra Brik"
+    },
+    {
+      "id": "kolynos-crema-dental",
+      "name": "Crema dental",
+      "brand": "Kolynos",
+      "category": "Higiene personal",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false
+    },
+    {
+      "id": "vual-papel-higi-nico-3-rollos",
+      "name": "Papel higiénico 3 rollos",
+      "brand": "Vual",
+      "category": "Papel y limpieza",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "3 rollos"
+    },
+    {
+      "id": "vual-papel-higi-nico-120-m",
+      "name": "Papel higiénico 120 m",
+      "brand": "Vual",
+      "category": "Papel y limpieza",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "120 m"
+    },
+    {
+      "id": "snow-papel-higi-nico-m-xima-suavidad-4-rollos",
+      "name": "Papel higiénico Máxima Suavidad 4 rollos",
+      "brand": "Snow",
+      "category": "Papel y limpieza",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "4 rollos"
+    },
+    {
+      "id": "snow-papel-higi-nico-cl-sico-4-rollos",
+      "name": "Papel higiénico clásico 4 rollos",
+      "brand": "Snow",
+      "category": "Papel y limpieza",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "4 rollos"
+    },
+    {
+      "id": "elegante-papel-higi-nico-doble-hoja-4-rollos",
+      "name": "Papel higiénico doble hoja 4 rollos",
+      "brand": "Elegante",
+      "category": "Papel y limpieza",
+      "image": "assets/products/elegante-papel-higi-nico-doble-hoja-4-rollos.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/papel-higienico-doble-hoja-elegante-4-x-30-m-628282/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/913204/7793344000517_02.jpg?v=639221425818900000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "4 rollos"
+    },
+    {
+      "id": "ayud-n-lavandina",
+      "name": "Lavandina",
+      "brand": "Ayud?n",
+      "category": "Limpieza",
+      "image": "assets/products/lavanayudin.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": true,
+      "unit": "botella"
+    },
+    {
+      "id": "cif-limpiador-cremoso-original-x-500-ml",
+      "name": "Limpiador cremoso original x 500 ml",
+      "brand": "Cif",
+      "category": "Limpieza",
+      "image": "assets/products/cif-crema.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": true,
+      "unit": "500 ml"
+    },
+    {
+      "id": "cif-limpiador-multiuso-x-500-ml",
+      "name": "Limpiador multiuso x 500 ml",
+      "brand": "Cif",
+      "category": "Limpieza",
+      "image": "assets/products/ciflima.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": true,
+      "unit": "500 ml"
+    },
+    {
+      "id": "procenex-limpiador-l-quido-desinfectante",
+      "name": "Limpiador líquido desinfectante",
+      "brand": "Procenex",
+      "category": "Limpieza",
+      "image": "assets/products/procenex-limpiador-l-quido-desinfectante.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/limpiador-liquido-desinfectante-procenex-pisos-original-900-ml-584304/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/934945/7791130683753_01.jpg?v=639251694221800000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "h-roe-plus-limpiador-de-ropa-concentrado-x-750-ml",
+      "name": "Limpiador de ropa concentrado x 750 ml",
+      "brand": "H?roe Plus",
+      "category": "Limpieza",
+      "image": "assets/products/h-roe-plus-limpiador-de-ropa-concentrado-x-750-ml.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/detergente-plus-cremoso-colageno-heroe-750-cc/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/970760/7798131250557_02.jpg?v=639282929636800000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "750 ml"
+    },
+    {
+      "id": "magistral-detergente-concentrado-x-450-ml",
+      "name": "Detergente concentrado x 450 ml",
+      "brand": "Magistral",
+      "category": "Limpieza",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "450 ml"
+    },
+    {
+      "id": "dove-jab-n-en-barra-original-x-90-g",
+      "name": "Jabón en barra original x 90 g",
+      "brand": "Dove",
+      "category": "Higiene personal",
+      "image": "assets/products/jabondove.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": true,
+      "unit": "90 g"
+    },
+    {
+      "id": "rexona-antitranspirante-aerosol",
+      "name": "Antitranspirante aerosol",
+      "brand": "Rexona",
+      "category": "Higiene personal",
+      "image": "assets/products/rexona12.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": true
+    },
+    {
+      "id": "ala-jab-n-en-polvo",
+      "name": "Jabón en polvo",
+      "brand": "Ala",
+      "category": "Limpieza",
+      "image": "assets/products/ala-jab-n-en-polvo.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/jabon-en-polvo-ala-bicarbonato-800-grs-778331/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/917076/7791290796829_01.jpg?v=639228377804470000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "arcor-mermelada-de-durazno",
+      "name": "Mermelada de durazno",
+      "brand": "Arcor",
+      "category": "Almac?n",
+      "image": "assets/products/arcor-mermelada-de-durazno.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/mermelada-arcor-de-durazno-454-g/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/381265/7790580132163_E01.jpg?v=638315050330100000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "nobleza-gaucha-yerba-mate-selecci-n-x-500-g",
+      "name": "Yerba mate selección x 500 g",
+      "brand": "Nobleza Gaucha",
+      "category": "Almac?n",
+      "image": "assets/products/yerbanobleza.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": true,
+      "unit": "500 g"
+    },
+    {
+      "id": "tarag-yerba-mate-x-1-kg",
+      "name": "Yerba mate x 1 kg",
+      "brand": "Tarag??",
+      "category": "Almac?n",
+      "image": "assets/products/yerbataragui.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": true,
+      "unit": "1 kg"
+    },
+    {
+      "id": "rosamonte-yerba-mate-x-1-kg",
+      "name": "Yerba mate x 1 kg",
+      "brand": "Rosamonte",
+      "category": "Almac?n",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false,
+      "unit": "1 kg"
+    },
+    {
+      "id": "ledesma-az-car-x-1-kg",
+      "name": "Azúcar x 1 kg",
+      "brand": "Ledesma",
+      "category": "Almac?n",
+      "image": "assets/products/ledesma-az-car-x-1-kg.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/azucar-ledesma-molida-superior-bolsa-1-kg/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/945139/7792540250450_02.jpg?v=639269840018170000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "1 kg"
+    },
+    {
+      "id": "noel-champignones-en-lata",
+      "name": "Champignones en lata",
+      "brand": "Noel",
+      "category": "Conservas",
+      "image": null,
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": null,
+      "imageRightsApproved": false
+    },
+    {
+      "id": "knorr-caldo-saborizante",
+      "name": "Caldo / saborizante",
+      "brand": "Knorr",
+      "category": "Almac?n",
+      "image": "assets/products/knorr-caldo-saborizante.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/caldo-knorr-de-gallina-deshidratado-12-cubos-737144/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/900898/7794000008540_E01.jpg?v=639191330859170000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "coca-cola-coca-cola-x-2-25-l",
+      "name": "Coca-Cola x 2,25 L",
+      "brand": "Coca-Cola",
+      "category": "Bebidas",
+      "image": "assets/products/coca-cola-coca-cola-x-2-25-l.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/gaseosa-cola-coca-cola-sabor-original-225-lts-30138/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/332148/7790895000997_E01.jpg?v=639148981511530000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "2,25 L"
+    },
+    {
+      "id": "asado-x-kg",
+      "name": "Asado x kg",
+      "brand": "",
+      "category": "Carnes y congelados",
+      "image": "assets/products/asado-x-kg.webp",
+      "price": 20000,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/tapa-de-asado-de-novillo-x-kg-57088/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/910314/2506022000007_02.jpg?v=639215504365700000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "kg"
+    },
+    {
+      "id": "vac-o-x-kg",
+      "name": "Vacío x kg",
+      "brand": "",
+      "category": "Carnes y congelados",
+      "image": "assets/products/vac-o-x-kg.webp",
+      "price": 22000,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/vacio-de-novillo-x-kg-13767/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/948264/2504697000001_1.jpg?v=639274924587270000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "kg"
+    },
+    {
+      "id": "roast-beef-x-kg",
+      "name": "Roast beef x kg",
+      "brand": "",
+      "category": "Carnes y congelados",
+      "image": "assets/products/roast-beef-x-kg.webp",
+      "price": 17500,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/roast-beef-de-novillo-x-kg-662851/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/910296/2505710000008_02.jpg?v=639215456081070000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "kg"
+    },
+    {
+      "id": "picada-x-kg",
+      "name": "Picada x kg",
+      "brand": "",
+      "category": "Carnes y congelados",
+      "image": "assets/products/picada-x-kg.webp",
+      "price": 15000,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/carne-picada-congelada-swift-1-kg-706077/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/934239/7790360974037_02.jpg?v=639251625075770000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "kg"
+    },
+    {
+      "id": "chorizo-x-kg",
+      "name": "Chorizo x kg",
+      "brand": "",
+      "category": "Carnes y congelados",
+      "image": "assets/products/chorizo-x-kg.webp",
+      "price": 12000,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/chorizo-parrillero-carrefour-220-g-x-2-uni--720196/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/877030/7798183631441_E02.jpg?v=639147311797330000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "kg"
+    },
+    {
+      "id": "morcilla-x-kg",
+      "name": "Morcilla x kg",
+      "brand": "",
+      "category": "Carnes y congelados",
+      "image": "assets/products/morcilla-x-kg.webp",
+      "price": 12000,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/morcilla-rosca-en-gancho-x-kg-718755/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/883437/2508700000002_02.jpg?v=639156783091770000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "kg"
+    },
+    {
+      "id": "milanesa-x-kg",
+      "name": "Milanesa x kg",
+      "brand": "",
+      "category": "Carnes y congelados",
+      "image": "assets/products/milanesa-x-kg.webp",
+      "price": 11000,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/milanesa-de-nalga-de-novillo-x-kg-662847/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/910241/2505705000006_02.jpg?v=639215423515300000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, máximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "kg"
+    },
+    {
+      "id": "pata-y-muslo-x-kg",
+      "name": "Pata y muslo x kg",
+      "brand": "",
+      "category": "Carnes y congelados",
+      "image": "assets/products/generic-pata-y-muslo-x-kg.webp",
+      "price": 6500,
+      "stock": null,
+      "active": true,
+      "credit": {
         "author": "Favela Almac?n",
         "productUrl": "",
         "imageUrl": "",
@@ -2598,7 +3468,7 @@
         "illustrative": true
       },
       "imageRightsApproved": true,
-      "unit": "100 g"
+      "unit": "kg"
     }
   ]
 }
