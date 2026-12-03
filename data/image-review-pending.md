@@ -50,6 +50,21 @@ Este documento registra imágenes que no se cargaron para evitar asociaciones du
 - Cañuelas — Arroz largo fino x 500 g, paquete verde
 - Albeto / El Abeto — Tomates perita pelados, lata
 - Arcor / Knorr — Puré de tomate / salsa lista, tetra brik
+- Cepita — Jugo naranja x 1,5 L
+- Apóstoles — Leche chocolatada x 1 L
+- Levité — Agua saborizada limón x 1,5 L
+- Levité — Agua saborizada naranja x 1,5 L
+- Levité — Agua saborizada pomelo x 1,5 L
+- Coca-Cola — Gaseosa x 1,75 L
+- Coca-Cola Zero — Gaseosa x 1,75 L
+- Coca-Cola — Botella retornable
+- Sprite — Gaseosa x 2 L
+- 7Up — Gaseosa x 2 L
+- Soda sin marca definida
+- Baggio — Jugo x 1,5 L
+- Agua sin marca x 2 L
+- Levité — Presentación chica
+- Cunnington — Sabor/presentación no definida
 
 ## Coincidencias revisadas
 
@@ -57,6 +72,7 @@ Este documento registra imágenes que no se cargaron para evitar asociaciones du
 - **Panchín** queda sin imagen porque no se encontró una ficha de producto exacta y verificable.
 - Las tres variantes de Don Sebastián y los dos productos Promo Lucchettineta solo aparecieron en imágenes de 500×500 o sin la promoción exacta.
 - Para Arcor / Knorr se dejó placeholder porque la marca real no quedó definida.
+- En bebidas, se priorizó la capacidad exacta: no se reutilizaron botellas 2,25 L para productos de 2 L ni packs/latas para presentaciones individuales.
 
 ## Criterio aplicado
 
