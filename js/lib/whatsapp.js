@@ -10,7 +10,7 @@ export function buildOrderMessage(items, productsById, businessName = 'Favela Al
     if (!product) throw new Error('El pedido contiene un producto que no está en el catálogo.');
     const price = product.price === null
       ? ''
-      : `${formatMoney(product.price)} por unidad (referencia)`;
+      : `${formatMoney(product.price)} `;
     if (product.price === null) missingPrices = true;
     else pricedSubtotal += product.price * item.quantity;
     return `- ${product.name}: ${formatQuantity(item.quantity)} · ${price}`;
