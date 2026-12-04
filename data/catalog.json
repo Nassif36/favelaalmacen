@@ -1061,12 +1061,12 @@
       "name": "Garrafa 10kg",
       "brand": "",
       "category": "Almacén",
-      "image": null,
+      "image": "assets/products/garrafa-10kg-ypf-359ef9d894a7.webp",
       "price": 40000,
       "stock": null,
       "active": true,
       "credit": null,
-      "imageRightsApproved": false
+      "imageRightsApproved": true
     },
     {
       "id": "prepizza",
@@ -1414,24 +1414,15 @@
     },
     {
       "id": "speed",
-      "name": "Speed Unlimited x 473 ml",
-      "brand": "Speed Unlimited",
-      "category": "Bebidas",
-      "image": "assets/products/speed.webp",
-      "price": null,
+      "name": "Speed",
+      "brand": "",
+      "category": "Bebidas alcohólicas",
+      "image": "assets/products/spid.webp",
+      "price": 3600,
       "stock": null,
       "active": true,
-      "credit": {
-        "author": "Jumbo Argentina",
-        "productUrl": "https://www.jumbo.com.ar/energizante-speed-unlimited-473cc-2/p",
-        "imageUrl": "https://jumboargentina.vteximg.com.br/arquivos/ids/824423/Energizante-Speed-Unlimited-473-Ml-1-270699.jpg?v=638514813739870000",
-        "license": "",
-        "licenseUrl": "",
-        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
-        "illustrative": false
-      },
-      "imageRightsApproved": true,
-      "unit": "473 ml"
+      "credit": null,
+      "imageRightsApproved": true
     },
     {
       "id": "cerveza-de-limon",
