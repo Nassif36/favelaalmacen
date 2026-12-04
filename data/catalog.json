@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "Listas de precios manuscritas de Favela Almacén del 01/12/2026",
   "sourceExportedAt": "2026-12-01T15:38:23.696Z",
-  "updatedAt": "2026-12-02T23:10:00.000Z",
+  "updatedAt": "2026-12-04T01:05:00.000Z",
   "categories": [
     "Frutas y verduras",
     "Lácteos",
@@ -19,7 +19,8 @@
     "Conservas",
     "Limpieza",
     "Bebidas",
-    "Pastas y fideos"
+    "Pastas y fideos",
+    "Snacks"
   ],
   "products": [
     {
@@ -2680,11 +2681,11 @@
     },
     {
       "id": "fresco-economico",
-      "name": "Queso fresco económico x 1kg",
+      "name": "Queso fresco económico x 100 g",
       "brand": "",
       "category": "Fiambres",
       "image": "assets/products/fiambre-fresco-economico.webp",
-      "price": 11500,
+      "price": 11900,
       "stock": null,
       "active": true,
       "credit": {
@@ -4095,16 +4096,25 @@
       "imageRightsApproved": false
     },
     {
-      "id": "arcor-knorr-pure-de-tomate-salsa-lista-tetra-brik",
-      "name": "Puré de tomate / salsa lista, tetra brik",
-      "brand": "Arcor / Knorr",
-      "category": "Almacén",
-      "image": null,
+      "id": "arcor-pure-de-tomate-brik-520-g",
+      "name": "Pur? de tomate brik x 520 g",
+      "brand": "Arcor",
+      "category": "Conservas",
+      "image": "assets/products/arcor-pure.webp",
       "price": null,
       "stock": null,
       "active": true,
-      "credit": null,
-      "imageRightsApproved": false
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/894801/7790580146115_02.jpg?v=639179300270430000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true,
+      "unit": "520 g"
     },
     {
       "id": "cepita-jugo-cepita-naranja-x-1-5-l",
@@ -4760,6 +4770,193 @@
         "author": "Carrefour Argentina",
         "productUrl": "https://www.carrefour.com.ar/cerveza-rubia-corona-710-ml-652326/p",
         "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/794009/7792798003716_01.jpg?v=639046412120970000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "matarazzo-integral",
+      "name": "Fideos tirabuz?n integral x 500 g",
+      "brand": "Matarazzo",
+      "category": "Pastas y fideos",
+      "image": "assets/products/matarazzo-integral.webp",
+      "price": null,
+      "stock": null,
+      "active": true,
+      "unit": "500 g",
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/914096/7790070335968_01.jpg?v=639222250965630000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "lays-clasicas-85-g",
+      "name": "Papas fritas clásicas x 85 g",
+      "brand": "Lays",
+      "category": "Snacks",
+      "image": "assets/products/lays-clasicas-85-g.webp",
+      "price": 4000,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/papas-fritas-lays-clasicas-85-g-721950/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/896506/7790310985458_E01.jpg?v=639184213936330000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "doritos-sweet-chili-74-g",
+      "name": "Nachos Sweet Chili x 74 g",
+      "brand": "Doritos",
+      "category": "Snacks",
+      "image": "assets/products/doritos-sweet-chili-74-g.webp",
+      "price": 4000,
+      "stock": null,
+      "active": true,
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/nachos-doritos-sweet-chili-74-grs-757469/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/904554/7790310987070_02.jpg?v=639199120422500000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "cheetos-original-85-g",
+      "name": "Cheetos Original x 85 g",
+      "brand": "Cheetos",
+      "category": "Snacks",
+      "image": "assets/products/cheetos-original-85-g.webp",
+      "price": 4000,
+      "stock": null,
+      "active": true,
+      "unit": "85 g",
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/chorizo-de-maiz-sabor-a-queso-cheetos-original-85-g-729769/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/904232/7790310985809_E01.jpg?v=639198971153230000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "3d-mega-queso-43-g",
+      "name": "3D Mega Queso (Original) x 43 g",
+      "brand": "3D",
+      "category": "Snacks",
+      "image": "assets/products/3d-mega-queso-43-g.webp",
+      "price": 2300,
+      "stock": null,
+      "active": true,
+      "unit": "43 g",
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/tubitos-de-harina-de-maiz-sabor-queso-3d-mega-queso-43-g-706849/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/905464/7790310985113_E01.jpg?v=639201744279000000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "krachitos-nachos-queso-75-g",
+      "name": "Nachos sabor queso x 75 g",
+      "brand": "Krachitos",
+      "category": "Snacks",
+      "image": "assets/products/krachitos-nachos-queso-75-g.webp",
+      "price": 2000,
+      "stock": null,
+      "active": true,
+      "unit": "75 g",
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/nachos-krachitos-sabor-queso-75-grs-772613/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/904581/7794520870269_E02.jpg?v=639199128565470000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "doritos-pizza-74-g",
+      "name": "Nachos sabor pizza x 74 g",
+      "brand": "Doritos",
+      "category": "Snacks",
+      "image": "assets/products/doritos-pizza-74-g.webp",
+      "price": 4000,
+      "stock": null,
+      "active": true,
+      "unit": "74 g",
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/nachos-sabor-pizza-doritos-74-grs-775392/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/799726/7790310988282_E01.jpg?v=639063367440130000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "doritos-original-77-g",
+      "name": "Nachos sabor queso Original x 77 g",
+      "brand": "Doritos",
+      "category": "Snacks",
+      "image": "assets/products/doritos-original-77-g.webp",
+      "price": 4000,
+      "stock": null,
+      "active": true,
+      "unit": "77 g",
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/nachos-sabor-a-queso-doritos-77-g-721951/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/904458/7790310985649_E01.jpg?v=639199033263630000",
+        "license": "",
+        "licenseUrl": "",
+        "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
+        "illustrative": false
+      },
+      "imageRightsApproved": true
+    },
+    {
+      "id": "macritas-original-150-g",
+      "name": "Nachos Original x 150 g",
+      "brand": "Macritas",
+      "category": "Snacks",
+      "image": "assets/products/macritas-original-150-g.webp",
+      "price": 2700,
+      "stock": null,
+      "active": true,
+      "unit": "150 g",
+      "credit": {
+        "author": "Carrefour Argentina",
+        "productUrl": "https://www.carrefour.com.ar/nachos-macritas-originales-en-bolsa-150-g-729240/p",
+        "imageUrl": "https://carrefourar.vteximg.com.br/arquivos/ids/904512/7790538010253_E02.jpg?v=639199100689230000",
         "license": "",
         "licenseUrl": "",
         "changes": "Imagen original redimensionada a WebP, m?ximo 800 px.",
