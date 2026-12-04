@@ -4,6 +4,8 @@ import { getPublicProducts, isSafeImagePath, validateCatalog } from '../js/lib/c
 import { createCart, MAX_QUANTITY } from '../js/lib/cart.js';
 import { formatMoney, parsePriceInput } from '../js/lib/format.js';
 import { buildOrderMessage, buildWhatsAppUrl } from '../js/lib/whatsapp.js';
+import { normalizePickupDetails } from '../js/lib/pickup.js';
+import { SETTINGS } from '../js/config.js';
 
 function product(overrides = {}) {
   return {
@@ -121,6 +123,33 @@ test('una actualización de otra pestaña se reconcilia antes de notificar al ca
   }));
   assert.deepEqual(cart.reload([product({ stock: 0 })]), { removed: 1 });
   assert.deepEqual(observed, [{ id: 'yerba-1', quantity: 3 }]);
+});
+
+test('los datos de retiro exigen nombre, muelle y río válidos', () => {
+  const valid = { name: ' Ana ', dock: ' Muelle 3 ', river: ' Río Paraná ' };
+  assert.deepEqual(normalizePickupDetails(valid), { name: 'Ana', dock: 'Muelle 3', river: 'Río Paraná' });
+  for (const field of ['name', 'dock', 'river']) {
+    assert.equal(normalizePickupDetails({ ...valid, [field]: 'x'.repeat(100) })[field].length, 100);
+    for (const value of ['', '   ', null, 'Texto\nOtro', 'Texto\rOtro', 'x'.repeat(101)]) {
+      assert.throws(() => normalizePickupDetails({ ...valid, [field]: value }), /Completá/);
+    }
+  }
+  assert.throws(() => normalizePickupDetails(), /Nombre de quien retira/);
+});
+
+test('la consulta incluye los datos de retiro en el WhatsApp configurado', () => {
+  const item = product({ name: 'Yerba', price: 1250 });
+  const items = [{ id: item.id, quantity: 2 }];
+  const byId = new Map([[item.id, item]]);
+  const pickup = { name: ' Ana ', dock: ' Muelle 3 ', river: ' Río Paraná ' };
+  const message = buildOrderMessage(items, byId, SETTINGS.businessName, pickup);
+  assert.match(message, /Nombre de quien retira: Ana\nMuelle: Muelle 3\nRío: Río Paraná/);
+  assert.match(message, /Yerba: 2/);
+  const url = new URL(buildWhatsAppUrl(SETTINGS.whatsappNumber, message));
+  assert.equal(url.pathname, `/${SETTINGS.whatsappNumber.replace(/\D/g, '')}`);
+  assert.equal(url.searchParams.get('text'), message);
+  assert.doesNotMatch(buildOrderMessage(items, byId), /Nombre de quien retira:/);
+  assert.throws(() => buildOrderMessage(items, byId, SETTINGS.businessName, { ...pickup, river: ' ' }), /Río/);
 });
 
 test('WhatsApp presenta una consulta sin inventar totales ni confirmar una compra', () => {

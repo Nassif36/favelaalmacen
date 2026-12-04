@@ -3,6 +3,7 @@ import { getPublicProducts, validateCatalog } from './lib/catalog.js';
 import { createCart, MAX_QUANTITY } from './lib/cart.js';
 import { escapeHtml, formatMoney, formatQuantity, normalizeText, slugify } from './lib/format.js';
 import { buildOrderMessage, buildWhatsAppUrl } from './lib/whatsapp.js';
+import { normalizePickupDetails } from './lib/pickup.js';
 
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -21,6 +22,10 @@ const els = {
   empty: $('[data-empty]'),
   resultCount: $('[data-result-count]'),
   showMore: $('[data-show-more]'),
+  pickupDialog: $('[data-pickup-dialog]'),
+  pickupForm: $('[data-pickup-form]'),
+  pickupError: $('[data-pickup-error]'),
+  pickupSummary: $('[data-pickup-summary]'),
   dialog: $('[data-cart-dialog]'),
   cartList: $('[data-cart-list]'),
   cartEmpty: $('[data-cart-empty]'),
@@ -46,7 +51,8 @@ const state = {
   category: 'todos',
   query: '',
   limit: PAGE_SIZE,
-  loaded: false
+  loaded: false,
+  pickup: null
 };
 const compactCategories = window.matchMedia('(max-width: 900px)');
 
@@ -96,6 +102,18 @@ function setupContact() {
   }
 }
 const hasWhatsApp = setupContact();
+
+function orderMessage() {
+  return buildOrderMessage(cart.items, state.byId, SETTINGS.businessName, state.pickup);
+}
+
+function openPickupDetails() {
+  els.pickupError.hidden = true;
+  for (const key of ['name', 'dock', 'river']) {
+    els.pickupForm.elements.namedItem(key).value = state.pickup?.[key] || '';
+  }
+  els.pickupDialog.showModal();
+}
 
 function buildCategories(products) {
   const counts = new Map();
@@ -242,7 +260,7 @@ function renderCart() {
   els.fab.hidden = empty;
   els.fabCount.textContent = formatQuantity(cart.totalUnits);
   els.clearCart.hidden = empty;
-  els.copyOrder.disabled = empty;
+  els.copyOrder.disabled = empty || !state.pickup;
   if (empty) els.manualCopy.hidden = true;
 
   const missingPrices = items.some((item) => state.byId.get(item.id).price === null);
@@ -253,14 +271,14 @@ function renderCart() {
   els.estimateValue.textContent = missingPrices && !pricedItems.length ? 'A confirmar' : formatMoney(subtotal);
   if (missingPrices && !pricedItems.length) els.estimateLabel.textContent = 'Precio final';
 
-  if (empty || !hasWhatsApp) {
+  if (empty || !hasWhatsApp || !state.pickup) {
     els.sendOrder.removeAttribute('href');
     els.sendOrder.setAttribute('aria-disabled', 'true');
   } else {
-    els.sendOrder.href = buildWhatsAppUrl(SETTINGS.whatsappNumber, buildOrderMessage(items, state.byId, SETTINGS.businessName));
+    els.sendOrder.href = buildWhatsAppUrl(SETTINGS.whatsappNumber, orderMessage());
     els.sendOrder.setAttribute('aria-disabled', 'false');
   }
-  if (!els.manualCopy.hidden && !empty) els.copyText.value = buildOrderMessage(items, state.byId, SETTINGS.businessName);
+  if (!els.manualCopy.hidden && !empty && state.pickup) els.copyText.value = orderMessage();
 }
 
 function updateCart() {
@@ -296,6 +314,23 @@ function commitQuantity(input) {
 }
 
 function bindEvents() {
+  els.pickupDialog.addEventListener('cancel', (event) => {
+    if (!state.pickup) event.preventDefault();
+  });
+  els.pickupForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    try {
+      state.pickup = normalizePickupDetails(Object.fromEntries(new FormData(els.pickupForm)));
+    } catch (error) {
+      els.pickupError.textContent = error.message;
+      els.pickupError.hidden = false;
+      return;
+    }
+    els.pickupSummary.textContent = `${state.pickup.name} · Muelle: ${state.pickup.dock} · Río: ${state.pickup.river}`;
+    els.pickupDialog.close();
+    renderCart();
+  });
+  $('[data-edit-pickup]').addEventListener('click', openPickupDetails);
   els.categoryMenu.open = !compactCategories.matches;
   compactCategories.addEventListener('change', (event) => { els.categoryMenu.open = !event.matches; });
   els.categories.addEventListener('click', (event) => {
@@ -373,8 +408,8 @@ function bindEvents() {
     if (!cart.isEmpty() && window.confirm('¿Vaciar toda la consulta?')) cart.clear();
   });
   els.copyOrder.addEventListener('click', async () => {
-    if (cart.isEmpty()) return;
-    const message = buildOrderMessage(cart.items, state.byId, SETTINGS.businessName);
+    if (cart.isEmpty() || !state.pickup) return;
+    const message = orderMessage();
     try {
       if (!navigator.clipboard?.writeText) throw new Error('El portapapeles no está disponible.');
       await navigator.clipboard.writeText(message);
@@ -399,6 +434,7 @@ function bindEvents() {
 
 async function init() {
   bindEvents();
+  openPickupDetails();
   cart.subscribe(updateCart);
   const params = new URLSearchParams(location.search);
   state.query = params.get('q') || '';

@@ -18,6 +18,7 @@ Abrí `http://127.0.0.1:8080/` para la tienda y `http://127.0.0.1:8080/admin/` p
 - El respaldo no contiene precios ni cantidades de stock. Ambos quedaron **sin informar**, no en cero. Los productos se pueden incluir en una **consulta**, pero no se pueden comprar ni pagar desde la aplicación. La consulta no reserva mercadería y el almacén debe confirmar el precio y la disponibilidad.
 - Es una copia: **no se sincroniza automáticamente** con el inventario original. Los cambios posteriores pueden existir solo en IndexedDB del navegador donde se usa esa aplicación. Exportá un respaldo desde allí y revisá los datos antes de actualizar la tienda.
 - El WhatsApp inicial es el contacto configurado en `catalogContact`; verificá que siga vigente y, si hace falta, cambiá `whatsappNumber` en `js\config.js`. Usá el número internacional sin espacios ni signos. Si falta o es inválido, se ofrece copiar la consulta en lugar de enviarla.
+- Al entrar se solicitan nombre, muelle y río; podés editarlos en «Mi consulta». Se incluyen en el mensaje y se conservan solo durante la visita.
 - El logo de Favela Almacén identifica la tienda y se muestra junto al nombre del negocio.
 
 ## Esquemas de color

@@ -1,6 +1,7 @@
 import { formatMoney, formatQuantity } from './format.js';
+import { normalizePickupDetails } from './pickup.js';
 
-export function buildOrderMessage(items, productsById, businessName = 'Favela Almacén') {
+export function buildOrderMessage(items, productsById, businessName = 'Favela Almacén', pickupDetails = null) {
   if (!items.length) throw new Error('Agregá productos antes de preparar la consulta.');
   let pricedSubtotal = 0;
   let missingPrices = false;
@@ -17,8 +18,15 @@ export function buildOrderMessage(items, productsById, businessName = 'Favela Al
   const subtotal = pricedSubtotal > 0
     ? `${missingPrices ? 'Subtotal parcial estimado de productos con precio' : 'Subtotal estimado'}: ${formatMoney(pricedSubtotal)}`
     : '';
+  const pickup = pickupDetails ? normalizePickupDetails(pickupDetails) : null;
   return [
     '¡Hola! Quiero consultar por estos productos:',
+    ...(pickup ? [
+      '',
+      `Nombre de quien retira: ${pickup.name}`,
+      `Muelle: ${pickup.dock}`,
+      `Río: ${pickup.river}`
+    ] : []),
     '',
     ...lines,
     ...(subtotal ? ['', subtotal] : []),

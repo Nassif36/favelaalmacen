@@ -163,6 +163,12 @@
     <div class="drawer-inner">
       <header class="drawer-header"><div><p class="eyebrow eyebrow-dark">TU LISTA</p><h2 id="cart-title">Mi consulta</h2></div><button class="icon-button" type="button" data-close-cart aria-label="Cerrar consulta">×</button></header>
       <div class="drawer-body">
+        <section class="pickup-summary" aria-label="Datos de retiro">
+          <h3>Datos de retiro</h3>
+          <p data-pickup-summary>Completá los datos para enviar tu pedido.</p>
+          <button class="link-button" type="button" data-edit-pickup>Editar datos de retiro</button>
+        </section>
+        <p class="cart-disclaimer">Enviá tu ubicación por WhatsApp para que podamos cotizar el envío y encontrar el lugar de entrega con mayor precisión.</p>
         <div class="cart-empty" data-cart-empty><span aria-hidden="true">♡</span><h3>Tu lista está vacía</h3><p>Agregá productos para preparar tu consulta.</p><button class="button button-outline" type="button" data-close-cart>Explorar productos</button></div>
         <ul class="cart-list" data-cart-list></ul>
       </div>
@@ -176,6 +182,24 @@
         <button class="link-button" type="button" data-clear-cart hidden>Vaciar lista</button>
       </footer>
     </div>
+  </dialog>
+
+  <dialog class="pickup-dialog" data-pickup-dialog aria-labelledby="pickup-title" aria-describedby="pickup-description">
+    <form data-pickup-form>
+      <p class="eyebrow eyebrow-dark">BIENVENIDO A FAVELA</p>
+      <h2 id="pickup-title">¿A nombre de quién?</h2>
+      <p id="pickup-description">Completá tus datos de retiro. Los incluiremos en tu pedido de WhatsApp.</p>
+      <label for="pickup-name">Nombre de quien retira *</label>
+      <input id="pickup-name" name="name" type="text" autocomplete="name" required maxlength="100" pattern=".*\S.*" autofocus>
+      <label for="pickup-dock">Muelle *</label>
+      <input id="pickup-dock" name="dock" type="text" required maxlength="100" pattern=".*\S.*">
+      <label for="pickup-river">Río *</label>
+      <input id="pickup-river" name="river" type="text" required maxlength="100" pattern=".*\S.*">
+      <p>Enviá tu ubicación por WhatsApp para que podamos cotizar el envío y encontrar el lugar de entrega con mayor precisión.</p>
+      <p class="pickup-error" data-pickup-error role="alert" hidden></p>
+      <button class="button button-primary button-block" type="submit">Guardar y continuar</button>
+      <p class="pickup-privacy">Estos datos se mantienen solo durante esta visita y se incluyen en el pedido de WhatsApp.</p>
+    </form>
   </dialog>
 
   <div class="toast" data-toast role="status" aria-live="polite" hidden></div>

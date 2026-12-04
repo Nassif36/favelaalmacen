@@ -385,6 +385,21 @@ html[data-theme="catalogo"] .product-image { background: var(--paper); }
 .manual-copy { display: grid; gap: 5px; color: var(--muted); font-size: .75rem; }.manual-copy textarea { width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: white; }
 .link-button { justify-self: center; padding: 2px; border: 0; background: transparent; color: var(--muted); font-size: .75rem; text-decoration: underline; }
 .toast { position: fixed; z-index: 50; left: 50%; bottom: 22px; width: max-content; max-width: calc(100% - 32px); padding: 11px 16px; border-radius: 9px; background: #1b3427; color: white; box-shadow: var(--shadow); font-size: .8rem; text-align: center; transform: translateX(-50%); }
+.pickup-error { margin: 0; padding: 10px 12px; border: 1px solid var(--danger); border-radius: 10px; background: var(--cream); color: var(--danger); font-size: .8rem; }
+.pickup-dialog { width: min(460px, calc(100% - 28px)); max-height: calc(100dvh - 28px); padding: clamp(20px, 5vw, 30px); border: 1px solid var(--line); border-radius: 22px; background: var(--paper); color: var(--ink); box-shadow: var(--shadow); overflow-y: auto; }
+.pickup-dialog::backdrop { background: rgb(21 37 47 / 65%); }
+.pickup-dialog form { display: grid; gap: 8px; }
+.pickup-dialog h2 { margin: 0; font-size: 1.65rem; letter-spacing: -.03em; }
+.pickup-dialog .eyebrow { margin: 0; }
+.pickup-dialog p { margin: 0 0 5px; font-size: .85rem; }
+.pickup-dialog label { margin-top: 5px; font-size: .85rem; font-weight: 750; }
+.pickup-privacy { color: var(--muted); font-weight: 400; }
+.pickup-dialog input { width: 100%; min-width: 0; min-height: 46px; padding: 10px 12px; border: 1px solid var(--surface-border); border-radius: 10px; background: var(--paper); color: var(--ink); font-size: 1rem; }
+.pickup-dialog .button { margin-top: 10px; }
+.pickup-dialog .pickup-privacy { margin-top: 5px; font-size: .72rem; }
+.pickup-summary { margin-bottom: 20px; padding: 14px; border: 1px solid var(--surface-border); border-radius: 12px; background: var(--surface-tint); }
+.pickup-summary h3 { margin: 0 0 5px; font-size: .9rem; }
+.pickup-summary p { margin: 0 0 8px; font-size: .8rem; overflow-wrap: anywhere; }
 
 @media (max-width: 900px) {
   .header-nav { display: none; }.theme-picker { margin-left: auto; }
